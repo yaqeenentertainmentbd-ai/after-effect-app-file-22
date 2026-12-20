@@ -1,32 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ExtensionManifest Version="6.0" ExtensionBundleId="com.adobe.frameio" ExtensionBundleVersion="2.18.0" ExtensionBundleName="Frame.io"
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.adobe.LABOR.LearningPanel" ExtensionBundleVersion="4.8.2" ExtensionBundleName="Learning Panel"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<ExtensionList>
-		<Extension Id="com.adobe.frameio" Version="2" />
+		<Extension Id="com.adobe.LABOR.LearningPanel.AEFT" />
+		<Extension Id="com.adobe.LABORLearningPanel.course" />
 	</ExtensionList>
 	<ExecutionEnvironment>
 		<HostList>
-			<Host Name="PPRO" Version="13.0" />
-			<Host Name="AEFT" Version="15.0" />
+			<Host Name="PPRO" Version="[22,99.9]" />
+			<Host Name="AEFT" Version="[22,99.9]" />
 		</HostList>
 		<LocaleList>
 			<Locale Code="All" />
 		</LocaleList>
 		<RequiredRuntimeList>
-			<RequiredRuntime Name="CSXS" Version="6.0" />
+			<RequiredRuntime Name="CSXS" Version="11.0" />
 		</RequiredRuntimeList>
 	</ExecutionEnvironment>
-
 	<DispatchInfoList>
-		<Extension Id="com.adobe.frameio">
+		<Extension Id="com.adobe.LABORLearningPanel.course">
+			<HostList>
+				<Host Name="PPRO" />
+			</HostList>
 			<DispatchInfo >
 				<Resources>
-					<MainPath>./welcome.html</MainPath>
+					<MainPath>./panel/index.html</MainPath>
+					<ScriptPath>./jsx/base.jsx</ScriptPath>
 					<CEFCommandLine>
-						<Parameter>--enable-nodejs</Parameter>
-						<Parameter>--mixed-context</Parameter>
 						<Parameter>--allow-file-access</Parameter>
 						<Parameter>--allow-file-access-from-files</Parameter>
+						<Parameter>--enable-nodejs</Parameter>
+						<Parameter>--mixed-context</Parameter>
 					</CEFCommandLine>
 				</Resources>
 				<Lifecycle>
@@ -34,15 +38,57 @@
 				</Lifecycle>
 				<UI>
 					<Type>Panel</Type>
-					<Menu>Frame.io</Menu>
+					<Menu>%UI_panelMenuName</Menu>
 					<Geometry>
 						<Size>
-							<Height>460</Height>
-							<Width>550</Width>
+							<Height>800</Height>
+							<Width>500</Width>
 						</Size>
+						<MaxSize>
+							<Height>10000</Height>
+							<Width>600</Width>
+						</MaxSize>
 						<MinSize>
-							<Height>460</Height>
-							<Width>550</Width>
+							<Height>200</Height>
+							<Width>300</Width>
+						</MinSize>
+					</Geometry>
+				</UI>
+			</DispatchInfo>
+		</Extension>
+		<Extension Id="com.adobe.LABOR.LearningPanel.AEFT">
+			<HostList>
+				<Host Name="AEFT" />
+			</HostList>
+			<DispatchInfo >
+				<Resources>
+					<MainPath>./panel/index.html</MainPath>
+					<ScriptPath>./jsx/base.jsx</ScriptPath>
+					<CEFCommandLine>
+						<Parameter>--allow-file-access</Parameter>
+						<Parameter>--allow-file-access-from-files</Parameter>
+						<Parameter>--enable-nodejs</Parameter>
+						<Parameter>--mixed-context</Parameter>
+					</CEFCommandLine>
+				</Resources>
+				<Lifecycle>
+					<AutoVisible>true</AutoVisible>
+				</Lifecycle>
+				<UI>
+					<Type>Panel</Type>
+					<Menu>%UI_panelMenuName</Menu>
+					<Geometry>
+						<Size>
+							<Height>800</Height>
+							<Width>500</Width>
+						</Size>
+						<MaxSize>
+							<Height>10000</Height>
+							<Width>600</Width>
+						</MaxSize>
+						<MinSize>
+							<Height>200</Height>
+							<Width>300</Width>
 						</MinSize>
 					</Geometry>
 				</UI>
