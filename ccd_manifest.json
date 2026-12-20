@@ -1,0 +1,9 @@
+{
+  "id": "com.adobe.cclibrariespanel",
+  "version": "4.4.461",
+  "minCCDVersion": "5.9.0.0",
+  "resourcePath": "./",
+  "resources": {
+    "js": "main.js"
+  }
+}
