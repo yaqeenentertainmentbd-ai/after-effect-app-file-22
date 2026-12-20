@@ -1,0 +1,48 @@
+.jt-smooth-table-container {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	right: 0px;
+	bottom: 0px;
+
+	background-color: #2b2f3b;
+
+	overflow: hidden;
+
+}
+.jt-smooth-table-scroll-container {
+	background-color: #0f1014;
+	position: absolute;
+	left: 0px;
+	right: 0px;
+	top: 0px;
+
+	pointer-events: none;
+}
+
+
+.jt-smooth-table-cell-container {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+
+	width: 100%;
+
+	pointer-events: none;
+
+
+	/*border:2px solid rgba(145,0,145,1);*/
+	/*box-sizing: border-box;*/
+
+}
+
+.jt-smooth-table-scroll-bar-container {
+
+	position: absolute;
+	right: 0px;
+	top: 0px;
+	bottom: 0px;
+	width: 14px;
+
+}
+

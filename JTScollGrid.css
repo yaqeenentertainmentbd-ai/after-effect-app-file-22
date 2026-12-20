@@ -1,0 +1,62 @@
+
+
+.jt-scroll-grid-container {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	bottom: 0px;
+	right: 0px;
+
+	overflow: hidden;
+
+	/*background-color: red;*/
+}
+
+.jt-scroll-grid-interaction {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	bottom: 0px;
+	right: 0px;
+
+	pointer-events: all;
+	/*background-color: red;*/
+}
+
+.jt-scroll-grid-layout-container {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	/*bottom: 0px;*/
+	right: 0px;
+
+	height: 1000px;
+
+
+	/*background-color: orange;*/
+
+	/*border: 2px solid black;*/
+
+	/*box-sizing: border-box;*/
+}
+
+.jt-scroll-grid-vertical-cell-container {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	bottom: 0px;
+	right: 0px;
+}
+
+.jt-scroll-grid-vertical-cell {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	bottom: 0px;
+	right: 0px;
+
+
+}
+
+
+

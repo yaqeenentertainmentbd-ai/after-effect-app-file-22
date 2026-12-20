@@ -1,0 +1,3653 @@
+.sprite-people-frame {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: 0px 0px;
+  overflow: hidden;
+  width: 34px;
+  height: 36px; }
+
+.sprite-plus-icon {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: 0px -36px;
+  overflow: hidden;
+  width: 20px;
+  height: 20px; }
+
+.sprite-notifications-normal {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: 0px -72px;
+  overflow: hidden;
+  width: 32px;
+  height: 32px; }
+
+.sprite-notifications-pressed {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: -36px -72px;
+  overflow: hidden;
+  width: 32px;
+  height: 32px; }
+
+.sprite-notifications-badge {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: -72px -72px;
+  overflow: hidden;
+  width: 32px;
+  height: 32px; }
+
+.sprite-popover-arrow {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: 0px -108px;
+  overflow: hidden;
+  width: 24px;
+  height: 12px; }
+
+.sprite-popover-x-button {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: 0px -144px;
+  overflow: hidden;
+  width: 55px;
+  height: 50px; }
+
+.sprite-switch-mask {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: -36px -36px;
+  overflow: hidden;
+  width: 70px;
+  height: 30px; }
+
+.sprite-switch-handle {
+  background-image: url("https://static-assets.frame.io/legacy/frameio-sprite-36x36.png");
+  background-position: -108px -36px;
+  overflow: hidden;
+  width: 26px;
+  height: 26px; }
+
+/* Player Page sprite */
+.player-page-sprite-marker-gray {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px 0px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-marker-gray-popover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px 0px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 14px;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-marker-red {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -34px 0px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-marker-orange {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px 0px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-marker-green {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px 0px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-marker-blue {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px 0px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-arrow-gray {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -34px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-arrow-gray-popover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -34px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 14px;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-arrow-red {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -34px -34px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-arrow-orange {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px -34px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-arrow-green {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px -34px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-arrow-blue {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px -34px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-rect-gray {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -68px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-rect-gray-popover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -68px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 9px;
+  top: 10px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-rect-red {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -34px -68px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-rect-orange {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px -68px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-rect-green {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px -68px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-rect-blue {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px -68px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-line-gray {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -102px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-line-gray-popover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -102px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 14px;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-line-red {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -34px -102px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-line-orange {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px -102px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-line-green {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px -102px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-line-blue {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px -102px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-version-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -136px; }
+
+.player-page-sprite-version-icon-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -34px -136px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-double-arrow {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px -136px; }
+
+.player-page-sprite-single-arrow-down {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px -136px;
+  background-position: -68px -148px;
+  position: absolute;
+  pointer-events: none;
+  top: 12px;
+  right: 0px;
+  width: 14px;
+  height: 12px; }
+
+.player-page-sprite-double-arrow-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px -136px;
+  width: 14px;
+  height: 24px; }
+
+.player-page-sprite-back-arrow {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px -136px;
+  position: absolute;
+  left: 12px;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-back-arrow-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -170px -136px;
+  position: absolute;
+  left: 12px;
+  top: 8px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-comments-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -204px -136px;
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 15px;
+  top: 10px;
+  pointer-events: none; }
+
+.player-page-sprite-previous-comment {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -238px -136px;
+  width: 16px;
+  height: 34px;
+  position: absolute;
+  left: 22px;
+  top: 10px;
+  pointer-events: none; }
+
+.player-page-sprite-next-comment {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -272px -136px;
+  width: 16px;
+  height: 34px;
+  position: absolute;
+  left: 22px;
+  top: 10px;
+  pointer-events: none; }
+
+.player-page-sprite-previous-comment-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -306px -136px;
+  width: 16px;
+  height: 34px;
+  position: absolute;
+  left: 22px;
+  top: 10px;
+  pointer-events: none; }
+
+.player-page-sprite-next-comment-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -340px -136px;
+  width: 16px;
+  height: 34px;
+  position: absolute;
+  left: 22px;
+  top: 10px;
+  pointer-events: none; }
+
+.player-page-sprite-previous-comment-disabled {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -374px -136px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-next-comment-disabled {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -408px -136px;
+  width: 34px;
+  height: 34px; }
+
+.player-page-sprite-annotation-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -170px;
+  position: absolute;
+  left: 12px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-annotation-icon-active {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -34px -170px;
+  position: absolute;
+  left: 12px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-download-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -68px -170px;
+  position: absolute;
+  left: 10px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-download-icon-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px -170px;
+  position: absolute;
+  left: 10px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-download-icon-pressed {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px -170px;
+  position: absolute;
+  left: 10px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-send-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -170px -170px;
+  position: absolute;
+  left: 11px;
+  top: 5px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-send-icon-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -204px -170px;
+  position: absolute;
+  left: 11px;
+  top: 5px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-send-icon-pressed {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -238px -170px;
+  position: absolute;
+  left: 11px;
+  top: 5px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-settings-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -272px -170px;
+  position: absolute;
+  left: 13px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-settings-icon-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -306px -170px;
+  position: absolute;
+  left: 13px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-settings-icon-pressed {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -340px -170px;
+  position: absolute;
+  left: 13px;
+  top: 4px;
+  width: 34px;
+  height: 34px;
+  pointer-events: none; }
+
+.player-page-sprite-down-arrow {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -374px -170px;
+  width: 24px;
+  height: 14px; }
+
+.player-page-sprite-down-arrow-hover {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -408px -170px;
+  width: 24px;
+  height: 14px; }
+
+.player-page-sprite-compare-icon {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: 0px -204px;
+  width: 102px;
+  height: 56px; }
+
+.player-page-sprite-left-seperator {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -102px -204px;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  bottom: 0px;
+  width: 2px; }
+
+.player-page-sprite-right-seperator {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -136px -204px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  bottom: 0px;
+  width: 2px; }
+
+.player-page-sprite-dark-arrow {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -170px -204px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 20px;
+  height: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+
+.player-page-sprite-annotation-popover-seperator {
+  background-image: url("https://static-assets.frame.io/legacy/player_page_sprite_34x34.png");
+  background-position: -204px -204px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 50px;
+  height: 2px;
+  pointer-events: none; }
+
+/* Player Sprite */
+.player-sprite-play-button {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px 0px;
+  /*	overflow: hidden;*/
+  width: 16px;
+  height: 20px;
+  left: 20px;
+  top: 7px; }
+
+.player-sprite-play-0-button {
+  background-position: 0px 0px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-play-0-button-hover {
+  background-position: -28px 0px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-play-1-button {
+  background-position: -56px 0px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-play-1-button-hover {
+  background-position: -84px 0px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-settings-button {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px -28px;
+  /*	overflow: hidden;*/
+  width: 22px;
+  height: 22px;
+  left: 18px;
+  top: 7px; }
+
+.player-sprite-settings-0-button {
+  background-position: 0px -28px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-settings-0-button-hover {
+  background-position: -28px -28px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-settings-0-button-selected {
+  background-position: -56px -28px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-button {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px -56px;
+  /*	overflow: hidden;*/
+  width: 28px;
+  height: 22px;
+  left: 16px;
+  top: 6px; }
+
+.player-sprite-sound-0-button {
+  background-position: 0px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-0-button-hover {
+  background-position: -84px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-0-button-selected {
+  background-position: -168px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-1-button {
+  background-position: -28px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-1-button-hover {
+  background-position: -112px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-1-button-selected {
+  background-position: -196px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-2-button {
+  background-position: -56px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-2-button-hover {
+  background-position: -140px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-sound-2-button-selected {
+  background-position: -224px -56px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-checkmark {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: -224px 0px;
+  /*	overflow: hidden;*/
+  pointer-events: none;
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  width: 28px;
+  height: 28px; }
+
+.player-sprite-guides-button {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px -84px;
+  /*	overflow: hidden;*/
+  width: 24px;
+  height: 22px;
+  left: 17px;
+  top: 7px; }
+
+.player-sprite-guides-0-button {
+  background-position: 0px -84px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-guides-0-button-hover {
+  background-position: -28px -84px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-guides-0-button-selected {
+  background-position: -56px -84px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-time-button {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px -112px;
+  /*	overflow: hidden;*/
+  width: 8px;
+  height: 16px;
+  left: 120px;
+  top: 9px; }
+
+.player-sprite-time-0-button {
+  background-position: 0px -112px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-time-0-button-hover {
+  background-position: -28px -112px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-time-0-button-selected {
+  background-position: -56px -112px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-fullscreen-button {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px -140px;
+  /*	overflow: hidden;*/
+  width: 22px;
+  height: 22px;
+  left: 18px;
+  top: 7px; }
+
+.player-sprite-fullscreen-0-button {
+  background-position: 0px -140px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-fullscreen-0-button-hover {
+  background-position: -28px -140px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-popup-arrow {
+  position: relative;
+  left: -50%;
+  width: 18px;
+  height: 10px;
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: 0px -168px;
+  /*	overflow: hidden;*/ }
+
+.player-sprite-button-seperator-left {
+  position: absolute;
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: -140px 0px;
+  /*	overflow: hidden;*/
+  top: 0px;
+  left: 0px;
+  width: 2px;
+  height: 34px; }
+
+.player-sprite-button-seperator-right {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: -140px 0px;
+  /*	overflow: hidden;*/
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  width: 2px;
+  height: 34px; }
+
+.player-sprite-play-head {
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: -168px 0px;
+  /*	overflow: hidden;*/
+  width: 6px;
+  height: 22px; }
+
+.player-sprite-sound-handle {
+  pointer-events: none;
+  position: absolute;
+  background-image: url("https://static-assets.frame.io/legacy/player_sprite_28x28.png");
+  background-position: -168px 0px;
+  /*	overflow: hidden;*/
+  width: 26px;
+  height: 26px; }
+
+/* Projects Page */
+/* no-repeat top left;*/
+.sprite-main-hamburger {
+  left: 16px;
+  top: 10px;
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-hamburger {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-hamburger-hover {
+  left: 16px;
+  top: 10px;
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-hamburger-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-trash {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-trash {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-trash-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-trash-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-new-folder {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-new-folder {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-new-folder-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-new-folder-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-sort {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -384px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-sort {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-sort-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -384px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-sort-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-settings {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 7px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-settings {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-settings-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 7px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-settings-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-settings-presentations {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5;
+  width: 26px;
+  height: 26px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-settings-presentations {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-download {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-download {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-download-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-download-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-download-player {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 8px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-download-player {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-star-solid {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -96px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  width: 20px;
+  height: 20px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-star-solid {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-star-outline {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px -96px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  width: 20px;
+  height: 20px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-star-outline {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-check-big-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -320px -64px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  top: 4px;
+  left: 0px;
+  width: 26px;
+  height: 24px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-check-big-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-check-black {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -320px -96px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  width: 12px;
+  height: 10px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-check-black {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-check-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -320px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  width: 12px;
+  height: 10px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-check-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-star-solid-thumb {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -96px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-star-solid-thumb {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-star-outline-thumb {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px -96px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-star-outline-thumb {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-star-solid-quicklook {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 48px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-star-solid-quicklook {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-star-outline-quicklook {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px -96px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 48px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-star-outline-quicklook {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-send {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-send {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-send-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 9px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-send-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-send-player {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 9px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-send-player {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-new-folder {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-new-folder {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-comments-small {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  display: inline-block; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-comments-small {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-play {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-play {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-collaborators {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -224px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 16px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-collaborators {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-x-new-project {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 21px;
+  top: 17px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-x-new-project {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-x-add-collaborator {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 21px;
+  top: 19px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-x-add-collaborator {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-x-add-photo {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 17px;
+  top: 16px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-x-add-photo {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-x-remove-team-member {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-x-remove-team-member {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-search {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-search {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-search-projects {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 20px;
+  top: 12px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-search-projects {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-search-collaborators {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 16px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-search-collaborators {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-search-comments {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 6px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=20)";
+  filter: alpha(opacity=20);
+  -moz-opacity: 0.2;
+  -khtml-opacity: 0.2;
+  opacity: 0.2; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-search-comments {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-notify {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -320px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: absolute;
+  left: 8px;
+  top: 5px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-notify {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-media-video {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6;
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 16px;
+  height: 12px;
+  -webkit-transform: translateZ(0); }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-media-video {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-media-audio {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6;
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 15px;
+  height: 15px;
+  -webkit-transform: translateZ(0); }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-media-audio {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-media-image {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6;
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 15px;
+  height: 16px;
+  -webkit-transform: translateZ(0); }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-media-image {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-media-zip {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6;
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 15px;
+  height: 18px;
+  -webkit-transform: translateZ(0); }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-media-zip {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-media-folder {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6;
+  position: absolute;
+  left: 16px;
+  bottom: 25px;
+  width: 20px;
+  height: 14px;
+  -webkit-transform: translateZ(0); }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-media-folder {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-media-document {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6;
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 12px;
+  height: 18px;
+  -webkit-transform: translateZ(0); }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-media-document {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-plus-project {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-plus-project {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-plus-project-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-plus-project-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-plus-collaborator {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-plus-collaborator {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-plus-collaborator-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-plus-collaborator-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-down-small {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -224px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-down-small {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-down-small-annotation-options {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -224px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  right: 8px;
+  width: 12px;
+  top: 16px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-down-small-annotation-options {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-down-large {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-down-large {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-annotation-tag-icon {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  top: 3px;
+  left: 3px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-annotation-tag-icon {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-edit-tag-icon {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -320px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 4px;
+  top: 4px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-edit-tag-icon {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-zip-large {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -64px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 35px;
+  height: 48px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-zip-large {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-doc-large {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -64px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: absolute;
+  width: 35px;
+  height: 48px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-doc-large {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-upload {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px -64px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+  /*	left: 92px;*/
+  top: 48px;
+  width: 58px;
+  height: 64px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-upload {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-version-badge {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -64px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  border-top-right-radius: 5px;
+  width: 48px;
+  height: 48px;
+  pointer-events: all; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-version-badge {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-checkmark {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -64px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-checkmark {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-white-annotation-button {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 17px;
+  top: 12px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-white-annotation-button {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 8px;
+  top: 7px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-white-dropdown {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 18px;
+  top: 6px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-white-dropdown {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-red {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-red {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-orange {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-orange {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-green {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-green {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-brush-blue {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-brush-blue {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 8px;
+  top: 9px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-white-dropdown {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 18px;
+  top: 9px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-white-dropdown {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-red {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-red {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-orange {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -224px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-orange {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-green {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-green {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-blue {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px -128px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-blue {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-rect-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 8px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-rect-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-rect-white-dropdown {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 16px;
+  top: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-rect-white-dropdown {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-rect-red {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-rect-red {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-rect-orange {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-rect-orange {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-rect-green {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-rect-green {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-rect-blue {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-rect-blue {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-line-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 10px;
+  top: 9px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-line-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-line-white-dropdown {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 20px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-line-white-dropdown {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-line-red {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-line-red {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-line-orange {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -224px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-line-orange {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-line-green {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-line-green {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-line-blue {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-line-blue {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-versions {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: 0px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 26px;
+  height: 26px;
+  top: 8px;
+  left: 0px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=40)";
+  filter: alpha(opacity=40);
+  -moz-opacity: 0.4;
+  -khtml-opacity: 0.4;
+  opacity: 0.4; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-versions {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-versions-hover {
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+
+.sprite-main-updown-triangles {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 12px;
+  height: 24px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=40)";
+  filter: alpha(opacity=40);
+  -moz-opacity: 0.4;
+  -khtml-opacity: 0.4;
+  opacity: 0.4; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-updown-triangles {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-updown-triangles-sort {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 12px;
+  height: 24px;
+  top: 12px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=40)";
+  filter: alpha(opacity=40);
+  -moz-opacity: 0.4;
+  -khtml-opacity: 0.4;
+  opacity: 0.4; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-updown-triangles-sort {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-updown-triangles-hover {
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+
+.sprite-main-updown-triangles-split {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -32px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 14px;
+  height: 24px;
+  top: 10px;
+  left: 4px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+  filter: alpha(opacity=0);
+  -moz-opacity: 0;
+  -khtml-opacity: 0;
+  opacity: 0; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-updown-triangles-split {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.split-player-description-text-container:hover .sprite-main-updown-triangles-split {
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=40)";
+  filter: alpha(opacity=40);
+  -moz-opacity: 0.4;
+  -khtml-opacity: 0.4;
+  opacity: 0.4; }
+
+.sprite-main-back {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 14px;
+  top: 12px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-back {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-back-split {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  top: 12px;
+  left: 2px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-back-split {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-back-folder-split {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  top: 10px;
+  left: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+  filter: alpha(opacity=50);
+  -moz-opacity: 0.5;
+  -khtml-opacity: 0.5;
+  opacity: 0.5; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-back-folder-split {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-back-folder-split-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -64px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  top: 10px;
+  left: 8px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=70)";
+  filter: alpha(opacity=70);
+  -moz-opacity: 0.7;
+  -khtml-opacity: 0.7;
+  opacity: 0.7; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-back-folder-split-hover {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-comments-large {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -96px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 14px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=40)";
+  filter: alpha(opacity=40);
+  -moz-opacity: 0.4;
+  -khtml-opacity: 0.4;
+  opacity: 0.4; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-comments-large {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-left {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -128px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-left {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-right {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -160px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-right {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-arrow-down-details {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -192px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/ }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-arrow-down-details {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-sun {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -224px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 7px;
+  top: 8px;
+  width: 28px;
+  height: 28px;
+  pointer-events: none; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-sun {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-checkmark-small-pause {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 4px;
+  top: 6px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-checkmark-small-pause {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-checkmark-small-timestamp {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 88px;
+  top: 20px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-checkmark-small-timestamp {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-checkmark-small-new-user-checklist {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  left: 2px;
+  top: 4px;
+  width: 16px;
+  height: 12px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=20)";
+  filter: alpha(opacity=20);
+  -moz-opacity: 0.2;
+  -khtml-opacity: 0.2;
+  opacity: 0.2; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-checkmark-small-new-user-checklist {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-checkmark-small-icon-progress-white {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -256px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  top: 2px;
+  left: 1px;
+  width: 16px;
+  height: 12px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-checkmark-small-icon-progress-white {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-checkmark-small-icon-progress-dark {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px -160px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  position: relative;
+  display: inline-block;
+  top: 1px;
+  left: 1px;
+  width: 16px;
+  height: 12px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-checkmark-small-icon-progress-dark {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-headphones-light {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -288px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 44px;
+  height: 42px;
+  left: 13px;
+  top: 14px;
+  pointer-events: none; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-headphones-light {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+.sprite-main-headphones-dark {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/icons-main.png");
+  background-size: 416px 512px;
+  background-position: -352px -192px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  width: 44px;
+  height: 42px;
+  left: 13px;
+  top: 14px;
+  pointer-events: none; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-main-headphones-dark {
+      background-image: url("https://static-assets.frame.io/icons-main@2x.png"); } }
+
+/* New Player Sprite*/
+.sprite-player-play {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: 0px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 20px;
+  top: 10px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-play {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-play-0 {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: 0px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 20px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-play-0 {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-play-0-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: 0px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 20px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-play-0-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-play-1 {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -32px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 20px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-play-1 {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-play-1-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -32px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 20px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-play-1-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-settings {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -64px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-settings {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-settings-0-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -64px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-settings-0-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-settings-0-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -64px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-settings-0-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-guides {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -96px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-guides {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-guides-0-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -96px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-guides-0-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-guides-0-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -96px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-guides-0-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-fullscreen {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -128px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-fullscreen {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-fullscreen-0-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -128px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-fullscreen-0-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-checkmark {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -160px 0px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 8px;
+  top: 7px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-checkmark {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: 0px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-mute {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: 0px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-mute {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-3 {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -32px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-3 {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-3-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -32px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-3-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-3-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -32px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-3-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-2 {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -64px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-2 {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-2-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -64px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-2-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-2-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -64px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-2-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-1 {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -96px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-1 {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-1-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -96px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-1-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-1-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -96px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-1-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-0 {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -128px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-0 {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-0-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -128px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-0-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-volume-0-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -128px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-volume-0-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-triangles {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -160px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 16px;
+  top: 10px; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-triangles {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-time {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -160px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 140px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+  filter: alpha(opacity=60);
+  -moz-opacity: 0.6;
+  -khtml-opacity: 0.6;
+  opacity: 0.6; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-time {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-time-0-hover {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -160px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 140px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=80)";
+  filter: alpha(opacity=80);
+  -moz-opacity: 0.8;
+  -khtml-opacity: 0.8;
+  opacity: 0.8; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-time-0-hover {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.sprite-player-time-0-selected {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/legacy/player.png");
+  background-position: -160px -32px;
+  /*CSS for serving the retina image to devices with a high "device-pixel-ratio":*/
+  background-size: 280px 64px;
+  left: 140px;
+  top: 14px;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: alpha(opacity=100);
+  -moz-opacity: 1;
+  -khtml-opacity: 1;
+  opacity: 1; }
+  @media only screen and (-moz-min-device-pixel-ratio: 1.5), only screen and (-o-min-device-pixel-ratio: 3 / 2), only screen and (-webkit-min-device-pixel-ratio: 1.5), only screen and (min-devicepixel-ratio: 1.5), only screen and (min-resolution: 1.5dppx) {
+    .sprite-player-time-0-selected {
+      background-image: url("https://static-assets.frame.io/legacy/player%402x.png"); } }
+
+.test-profile-image-0 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: 0px 0px;
+  overflow: hidden; }
+
+.test-profile-image-1 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -28px 0px;
+  overflow: hidden; }
+
+.test-profile-image-2 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -56px 0px;
+  overflow: hidden; }
+
+.test-profile-image-3 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -84px 0px;
+  overflow: hidden; }
+
+.test-profile-image-4 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -112px 0px;
+  overflow: hidden; }
+
+.test-profile-image-5 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -140px 0px;
+  overflow: hidden; }
+
+.test-profile-image-6 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -168px 0px;
+  overflow: hidden; }
+
+.test-profile-image-7 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -196px 0px;
+  overflow: hidden; }
+
+.test-profile-image-8 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -224px 0px;
+  overflow: hidden; }
+
+.test-profile-image-8 {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("https://static-assets.frame.io/legacy/profile-sprite.png");
+  background-position: -252px 0px;
+  overflow: hidden; }
+
+.login-signup-frameio-logo {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: 0px 0px;
+  background-size: 200px 80px;
+  width: 180px; }
+
+.login-signup-password-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: 0px -40px;
+  background-size: 200px 80px;
+  width: 20px;
+  height: 25px; }
+
+.login-signup-email-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -40px -40px;
+  background-size: 200px 80px;
+  width: 24px;
+  height: 16px; }
+
+.login-signup-name-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -80px -40px;
+  background-size: 200px 80px;
+  width: 24px;
+  height: 24px; }
+
+.login-signup-google-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -120px -40px;
+  background-size: 200px 80px;
+  width: 14px;
+  height: 22px; }
+
+.login-signup-facebook-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -160px -40px;
+  background-size: 200px 80px;
+  width: 10px;
+  height: 22px; }
+
+.form-card-frameio-logo {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: 0px 0px;
+  background-size: 200px 80px;
+  width: 180px; }
+
+.form-card-password-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: 0px -40px;
+  background-size: 200px 80px;
+  width: 20px;
+  height: 25px; }
+
+.form-card-email-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -40px -40px;
+  background-size: 200px 80px;
+  width: 24px;
+  height: 16px; }
+
+.form-card-name-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -80px -40px;
+  background-size: 200px 80px;
+  width: 24px;
+  height: 24px; }
+
+.form-card-google-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -120px -40px;
+  background-size: 200px 80px;
+  width: 14px;
+  height: 22px; }
+
+.form-card-facebook-icon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: url("https://static-assets.frame.io/login-signup-sprite.svg");
+  background-position: -160px -40px;
+  background-size: 200px 80px;
+  width: 10px;
+  height: 22px; }
