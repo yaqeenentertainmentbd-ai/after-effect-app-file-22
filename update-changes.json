@@ -1,0 +1,502 @@
+{
+	"updates":[
+		{
+			"type":"release",
+			"version":"2.17.0",
+			"date":"December 2023",
+			"changes":[
+				"Updates notification system"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.16.0",
+			"date":"August 2023",
+			"changes":[
+				"Fix account selector error"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.14.0",
+			"date":"April 2023",
+			"changes":[
+				"A new project and account selector thats rewritten for performance and better reliability for users with many projects",
+				"Fixed a bug to make created review links proper urls when pasting into documents and emails"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.13.0",
+			"date":"February 2023",
+			"changes":[
+				"Subtitles are now included when uploading an active sequence",
+				"Fixed an issue that caused unreliable auto-versioning of active sequences",
+				"Fixed an issue where version stacking sometimes created zombie files",
+				"Many other bug fixes and performance enhancements"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.12.0",
+			"date":"October 2022",
+			"changes":[
+				"Fixed an issue that automatically logged out of the Frame.io panel once every 16-24 hours",
+				"Fixed an issue that prevented importing after another import had been cancelled",
+				"Fixed an issue where a new Frame.io project couldn't be created when a Shared project was open"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.11.0",
+			"date":"April 11th, 2022",
+			"changes":[
+				"Login with your Adobe ID",
+				"Share links to internal and external collaborators directly from within the Extension",
+				"Runs natively on Apple Silicon"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.10.0",
+			"date":"February 20th, 2022",
+			"changes":[
+				"Support for M1 Silicon machines",
+				"Fix: Sequence names with double quotes fail to upload the active sequence"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.9.3",
+			"date":"October 14th, 2021",
+			"changes":[
+				"Add import and download options back to the thumb menu"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.9.2",
+			"date":"August 24th, 2021",
+			"changes":[
+				"Fixed: the After Effects extension wouldn’t upload Active Compositions",
+				"Fixed: the After Effects extension wouldn’t download or import media from Frame.io",
+				"Fixed: users couldn’t delete assets in the After Effects extension"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.9.1",
+			"date":"August 3rd, 2021",
+			"changes":[
+				"Better linking between Adobe Premiere Pro sequences and Frame.io assets when working with multiple Premiere Pro project.",
+				"Improved reliability for auto-versioning when navigating between folders in Frame.io"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.9.0",
+			"date":"June 1st, 2021",
+			"changes":[
+				"The UI now matches the look and feel of the Frame.io web app, making it more intuitive and easier to navigate",
+				"The reorganized collaboration controls provide more space within the panel to view assets",
+				"You can now navigate more easily between or within projects and folders using the improved folder breadcrumbs",
+				"The download and import options are now more accessible located directly in the main extension toolbar, making it easier to get files from Frame.io into your project",
+				"Fixed: When editing a sequence name within the export modal, the name sometimes reverted back to its original name",
+				"Fixed: Comments imported into the sequence would sometimes not appear in the timeline",
+				"Fixed: The comment count of items within the extension could become inaccurate",
+				"Fixed: Within the comment editing component, the delete icon was not visible",
+				"Fixed: Within AE, errors caused during rendering that prevented uploading",
+				"Fixed: The sequence is still opened although the file on Frame.io is not linked anymore",
+				"Fixed: Comment count displays 0 on some files"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.8.0",
+			"date":"March 10th, 2021",
+			"changes":[
+				"Login authentication is now rerouted to the web browser fixing SSO and Google auth issues",
+				"Fixed a sequence renaming issue that occurred during indexing. Sequence names now maintain their original name",
+				"Status labels added in the extension are now considered when sorting files by status in the web app"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.7.1",
+			"date":"November 19th, 2020",
+			"changes":[
+				"Fix: issue where SSO users are not redirected to browser for login",
+				"Fix: uploaded asset getting stuck in 'Generating Thumbnail' state",
+				"Fix: rendered comps in After Effects unexpectedly retaining their temp ID after multiple versions"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.7.0",
+			"date":"August 25th, 2020",
+			"changes":[
+				"Support for watermark ID"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.6.0",
+			"date":"May 5th, 2020",
+			"changes":[
+				"The new background renderer in After Effects let's you render and upload your composition while you can continue to work on your project",
+				"Fix: invalid characters in filenames caused downloads to fail (only on windows)"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.5.5",
+			"date":"April 7th, 2020",
+			"changes":[
+				"Support for macOS Catalina. Our FrameioHelper executable is notarized now. All uploads and downloads run without any interruptions from Gatekeeper.",
+				"Fixed: you're not logged out anymore after 8 hours of inactivity"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.5.4",
+			"date":"March 23th, 2020",
+			"changes":[
+				"Fixed: sequence playhead syncing is not working in the latest Premiere Pro release",
+				"Fixed: downloads fail on windows because of illegal characters in the file name. We're now replacing non-allowed characters by a '-' dash",
+				"Fixed: endless loading loop when a account exceeded limits"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.5.3",
+			"date":"March 15th, 2020",
+			"changes":[
+				"Changed: SSO users are authenticated in the browser now",
+				"Changed: the 'name' column auto-adjusts it's width in the list view, so you can read the full file name"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.5.2",
+			"date":"February 15th, 2020",
+			"changes":[
+				"New: Auto-detect proxy server settings option in the Preferences",
+				"Fix: The notifications panel can't be scrolled",
+				"Fix: Invisible characters break the comment import"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.5.1",
+			"date":"November 27th, 2019",
+			"changes":[
+				"Bug fixes and improvements"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.5.0",
+			"date":"November 6th, 2019",
+			"changes":[
+				"New: Support for team-only comments",
+				"New: The login or signup process is replaced by our highly secure Frame.io auth-portal",
+				"Fix: 'Import comments' is missing in context menu",
+				"Fix: When your authentication token is expired or revoked, your're now redirected to the login panel",
+				"Note: We discontinue the support for CC 2017 and earlier versions of Premiere Pro or After Effects"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.4.2",
+			"date":"September 25th, 2019",
+			"changes":[
+				"New: Strong password validation when signing up"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.4.1",
+			"date":"September 18th, 2019",
+			"changes":[
+				"New: The player is now displaying the video's source timecode",
+				"Fix: Comment timestamp display is missing in the player",
+				"Fix: Anonymous users have no user-icons or name in comment section",
+				"Fix: Exporting markers as comments is not working",
+				"Fix: Replies are imported as own timeline markers",
+				"Fix: All replies are attached to the last comment"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.4.0",
+			"date":"September 12th, 2019",
+			"changes":[
+				"New: With the new range-based comments you can now receive feedback for scenes and sections. Import them into your sequence as markers with durations or upload your markers as range-based comments.",
+				"New: Download or import our light weight proxy files and use them for your offline cut. Simply select one or more files to import and choose a resolution. Note: all our proxy files inherit the source timecode of your original uploaded video.",
+				"Changed: The text of a comment can now be selected and copied to clipboard",
+				"Changed: The last selected time display in the player will be memorized",
+				"Changed: The file browser memorizes the last file path that you navigated to",
+				"Fix: Occasionally 'Linked Sequence/Composition' tooltip pops up everywhere",
+				"Fix: The selection of multiple files has not been preserved when opening the contextual menu by right clicking"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.3.0",
+			"date":"July 24th, 2019",
+			"changes":[
+				"New: Status Labels available to select Approved, In Progress or Needs Review.",
+				"New: Project updates in realtime when other project members create, update, move or delete a file, folder or version stack",
+				"New: Comment counter on a file thumb",
+				"Fix: Comment “Sort by” button showed an incorrect sorting method",
+				"Fix: Selecting “Open in Browser” option on a Version Stack opened an invalid player page in the web app",
+				"Fix: Quicklook for audio was not working",
+				"Fix: Extension didn’t load for Adobe CC 2017 (and earlier)",
+				"Fix: Comments were duplicating"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.2.1",
+			"date":"June 19th, 2019",
+			"changes":[
+				"Fix: On some Premiere versions the extension is not fully loading after updating to v2.2.0",
+				"Minor security improvement"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.2.0",
+			"date":"June 17th, 2019",
+			"changes":[
+				"New: Edit your render output file name in the upload settings before rendering and uploading the active sequence",
+				"> COMMENTS: We've overhauled the comment section.",
+				"Changed: Comment and reply activity (creating, updating, deleting, liking or marking as complete) now happens in realtime",
+				"Changed: Updated permissions where only authors may edit their comments",
+				"Fixed: Some comments did not show the commenters name and avatar",
+				"> GENERAL",
+				"Changed: The project selector ensures the current project is always in view, so you don't have to scroll and search for it",
+				"Changed: Share links have been updated to use a new, shortened URL",
+				"Changed: Navigate to other Frame.io projects while Media Encoder is rendering in the background without interrupting the upload process",
+				"Fix: Folder item count displayed incorrect value",
+				"Fix: Collaborators could not upload files larger than 5GB",
+				"Fix: Version Stacks displayed the wrong uploaded date in list view",
+				"Fix: Importing a file from Frame.io failed if the filename contained special characters",
+				"Fix: When uploading sequences the extension occasionally kept on opening a timeline in Premiere"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.6",
+			"date":"July 11th, 2018",
+			"changes":[
+				"Fixed: Media Encoder is not opening or rendering when trying to upload the active sequence",
+				"Fixed: Project is not loading after login",
+				"Fixed: UI glitches when downloading or importing files bigger than 2GB"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.5",
+			"date":"June 11th, 2018",
+			"changes":[
+				"Fixed: SSO login (powered by Microsoft) does not work"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.4",
+			"date":"May 4th, 2018",
+			"changes":[
+				"Smaller security enhancement"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.3",
+			"date":"April 20th, 2018",
+			"changes":[
+				"Fixed: Upload failed with bigger files on 32-bit computers",
+				"Fixed: Uploading the Active Sequence or opening a video in the player fails"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.2",
+			"date":"March 21th, 2018",
+			"changes":[
+				"Fixed: Uploading the Active Sequence failed because of Media Encoder rendering errors"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.1",
+			"date":"March 21th, 2018",
+			"changes":[
+				"New background downloader",
+				"Fixed: users with exceeded account limits occasionally see a blank white screen",
+				"Fixed: some uploads get stuck in a 'Queued' state or sometimes don't finish"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.1.0",
+			"date":"January 11th, 2018",
+			"changes":[
+				"The new background uploader allows you to switch between Frame.io projects while a file upload is in progress. Even if your Adobe CC app unexpectedly quits, the new uploader picks up where it left off once you relaunch the app.",
+				"Premiere Pro only: Import markers as comments in your active sequence. In the comments section, click the 'arrow-down' button at the top and choose 'Upload Markers'"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.0.4",
+			"date":"November 18th, 2017",
+			"changes":[
+				"Small bug fixes",
+				"Migration to Adobe Add-ons"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.0.3",
+			"date":"October 24th, 2017",
+			"changes":[
+				"Compatibility with Premiere Pro and After Effects 2018",
+				"Fixed: uploads occasionally not working since the last update 2.0.2",
+				"Fixed: download / import of files to external hard drives did not work",
+				"Fixed: clicking notifications in the notification popover is not redirecting to the appropriate comment",
+				"Fixed: markers timing getting shifted when uploading",
+				"Fixed: Notification settings for 'Everyone' and 'Me' was swapped",
+				"Removed Preferences > Proxy Settings",
+				"(After Effects) annotation drawings were not properly imported with square video formats"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.0.2",
+			"date":"September 12th, 2017",
+			"changes":[
+				"New: Recently used custom render presets allows for quick access of frequently used preset",
+				"Fixed: the Frame.io extension freezes during the up- or download of bigger files"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.0.1",
+			"date":"November 18th, 2016",
+			"changes":[
+				"Changed: keep rendered file(s) after upload",
+				"Fixed: disappearing player controls when double-clicking a comment icon",
+				"(AE) fixed failed uploads after rendering finished",
+				"(AE) fixed imported annotation drawings that are misplaced when video/comp has a different aspect ratio than 16:9",
+				"Fixed: malformed links in comments cause the comment section to not scroll or show all comments",
+				"Fixed: Frame.io support chat icon is occasionally not available"
+			]
+		},
+		{
+			"type":"release",
+			"version":"2.0.0",
+			"date":"November 7th, 2016",
+			"changes":[
+				"After Effects CC 2015 (and above) support",
+				"Added lasso selection",
+				"Added Slack notifications switch in project settings",
+				"Enhanced quicklook support",
+				"Fixed: thumbnails occasionally disappear when uploading an active sequence",
+				"Fixed: missing menu option 'Import Comments'",
+				"Fixed: links in comments are not clickable"
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.2.1",
+			"date":"October 12th, 2016",
+			"changes":[
+				"Added proxy server preferences option.",
+				"Added playhead syncing during video playback.",
+				"Enhanced: Drastic speed improvements for indexing. Mainly noticeable for projects with a huge amount of project items.",
+				"Fixed: uploading duplicated sequences does not auto-version.",
+				"Fixed: the upload of the active sequence never starts if the user navigates to other folders during the rendering in Media Encoder.",
+				"Fixed: the render output location has not been memorized when choosing 'Custom Folder..' in the 'Upload Active Sequence' settings.",
+				"Fixed: switching versions in the player doesn´t open the appropriate sequence if the versions are linked to different sequences.",
+				"Fixed: thumbnails are not repositioning and uploaded video thumbs are not selectable.",
+				"Fixed: duplicate markers appearing when importing comments back into an uploaded sequence."
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.2.0",
+			"date":"August 2nd, 2016",
+			"changes":[
+				"Added new features to the comment section as known from the web app. Read receipts, 'New Comments' button, edit comments, comment likes, hide completed comments",
+				"Added md5 checksum verification for file uploads. This verifies if the uploaded file is identical to it´s local source.",
+				"Added indexing. This crawls and caches all assets of your project for faster access.",
+				"Added improvements which prevent the UI to completely freeze during launching the extension (mainly on projects with 3000+ assets). Please note that during indexing the UI might still feel laggy but this is a technical limitation that will be improved by Adobe in the future.",
+				"Added new logo to login screen",
+				"Fixed: when uploading sequences with marker to comment export, occasionally no comments or wrong markers have been uploaded to Frame.io",
+				"Fixed: file upload queue stucks after navigating through folders",
+				"Fixed: in some rare occasions, clicking on a comment does not move the Premiere sequence playhead to the right frame",
+				"Fixed: the user name and the account popup where unavailable for users with long names",
+				"Fixed: support chat not available",
+				"Many smaller fixes not worth mentioning"
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.1.2",
+			"date":"May 11th, 2016",
+			"changes":[
+				"This update fixes an issue that has been introduced with the last update (1.1.1). Sorry for the trouble!"
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.1.1",
+			"date":"May 11th, 2016",
+			"changes":[
+				"Added 'Work Area' to sequence upload settings",
+				"Fixed: occasionally uploads keep hanging and finally fail for unknown reasons",
+				"A lot of smaller fixes"
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.1.0",
+			"date":"May 5th, 2016",
+			"changes":[
+				"Added 'Preferences' to the account menu (which replaces 'Set Scratch Disk' entry)",
+				"Added a Preferences option to enable/disable the 'Automatic Background update'",
+				"Added: The Panel now remembers the last selected comment sorting method",
+				"Added 'Copy link' button to the Share panel",
+				"Added the sequence name to the 'Upload Settings' screen to avoid confusion",
+				"Added no-project & first-project graphics",
+				"Added Keyboard shortcuts (JKL, Space, Arrow keys, cmd/ctrl+A)",
+				"Fixed: Queueing the upload of multiple sequences does not work",
+				"Fixed: Uploaded sequences do not link playheads or do not auto-version",
+				"Fixed: Downloading or Importing files with back- or forward-slashes causes the panel to crash",
+				"Fixed: Having two double quotes in a sequence name breaks the upload",
+				"Fixed: Import comments causes the sequence being populated with comments from all files of a version stack",
+				"Removed ProRes render presets on Windows",
+				"Smaller fixes"
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.0.1",
+			"date":"Apr 11th, 2016",
+			"changes":[
+				"Fixed: Setting an initial Scratch Disk path while trying to upload the Active Sequence does not work.",
+				"Changed: automatically change the close-X button color of the Share panel to white/black based on the Share panel´s background-color.",
+				"Fixed: (Windows) in the Active Sequence upload settings users are not able to choose a custom preset .epr file."
+			]
+		},
+		{
+			"type":"release",
+			"version":"1.0.0",
+			"date":"Apr 11th, 2016",
+			"changes":[
+				"initial release"
+			]
+		}
+	]
+}
