@@ -1,0 +1,22 @@
+<lut name="ColorCurves1" unit=2>
+<lookup lut="ColorCurves1" function="ColorCurves1" variables="HueSatCurve, HueHueCurve, HueLumCurve, LumSatcurve" swizzle="0r,0g,0b,0a">
+<lut name="ColorCurves2" unit=3>
+<lookup lut="ColorCurves2" function="ColorCurves2" swizzle="0r" variables="SatSatCurve">
+<p>
+<settab 20>
+<br><br>
+<tab><curveeditor name="HueHueCurve" label=""$$$/Shaders/HueHueCurve/CurveEditors/Curve=HueHueCurve"" size="720" max="2" color="white" mode="hls" shape="straight">
+<tab><curveeditor name="LumSatCurve" label=""$$$/Shaders/LumSatCurve/CurveEditors/Curve=LumSatCurve"" size="720" max="2" color="white" mode="hls" shape="straight">
+<tab><curveeditor name="HueSatCurve" label=""$$$/Shaders/HueSatCurve/CurveEditors/Curve=HueSatCurve"" size="720" max="2" color="white" mode="hls" shape="straight">
+<tab><curveeditor name="HueLumCurve" label=""$$$/Shaders/HueLumCurve/CurveEditors/Curve=HueLumCurve"" size="720" max="2" color="white" mode="hls" shape="straight">
+<tab><curveeditor name="SatSatCurve" label=""$$$/Shaders/SatSatCurve/CurveEditors/Curve=SatSatCurve"" size="720" max="2" color="white" mode="hls" shape="straight">
+</p>
+  
+<extern name="luminance.x" noop=1 default=0.2126>
+<extern name="luminance.y" noop=1 default=0.7152>
+<extern name="luminance.z" noop=1 default=0.0722>
+
+<IRIDAScript>
+	rangeScaleOffset.x = 2.0;
+	rangeScaleOffset.y = 0;
+</IRIDAScript>
