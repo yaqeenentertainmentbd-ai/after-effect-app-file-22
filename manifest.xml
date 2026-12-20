@@ -1,98 +1,46 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ExtensionManifest Version="7.0" ExtensionBundleId="com.adobe.LABOR.LearningPanel" ExtensionBundleVersion="4.8.2" ExtensionBundleName="Learning Panel"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-	<ExtensionList>
-		<Extension Id="com.adobe.LABOR.LearningPanel.AEFT" />
-		<Extension Id="com.adobe.LABORLearningPanel.course" />
-	</ExtensionList>
-	<ExecutionEnvironment>
-		<HostList>
-			<Host Name="PPRO" Version="[22,99.9]" />
-			<Host Name="AEFT" Version="[22,99.9]" />
-		</HostList>
-		<LocaleList>
-			<Locale Code="All" />
-		</LocaleList>
-		<RequiredRuntimeList>
-			<RequiredRuntime Name="CSXS" Version="11.0" />
-		</RequiredRuntimeList>
-	</ExecutionEnvironment>
-	<DispatchInfoList>
-		<Extension Id="com.adobe.LABORLearningPanel.course">
-			<HostList>
-				<Host Name="PPRO" />
-			</HostList>
-			<DispatchInfo >
-				<Resources>
-					<MainPath>./panel/index.html</MainPath>
-					<ScriptPath>./jsx/base.jsx</ScriptPath>
-					<CEFCommandLine>
-						<Parameter>--allow-file-access</Parameter>
-						<Parameter>--allow-file-access-from-files</Parameter>
-						<Parameter>--enable-nodejs</Parameter>
-						<Parameter>--mixed-context</Parameter>
-					</CEFCommandLine>
-				</Resources>
-				<Lifecycle>
-					<AutoVisible>true</AutoVisible>
-				</Lifecycle>
-				<UI>
-					<Type>Panel</Type>
-					<Menu>%UI_panelMenuName</Menu>
-					<Geometry>
-						<Size>
-							<Height>800</Height>
-							<Width>500</Width>
-						</Size>
-						<MaxSize>
-							<Height>10000</Height>
-							<Width>600</Width>
-						</MaxSize>
-						<MinSize>
-							<Height>200</Height>
-							<Width>300</Width>
-						</MinSize>
-					</Geometry>
-				</UI>
-			</DispatchInfo>
-		</Extension>
-		<Extension Id="com.adobe.LABOR.LearningPanel.AEFT">
-			<HostList>
-				<Host Name="AEFT" />
-			</HostList>
-			<DispatchInfo >
-				<Resources>
-					<MainPath>./panel/index.html</MainPath>
-					<ScriptPath>./jsx/base.jsx</ScriptPath>
-					<CEFCommandLine>
-						<Parameter>--allow-file-access</Parameter>
-						<Parameter>--allow-file-access-from-files</Parameter>
-						<Parameter>--enable-nodejs</Parameter>
-						<Parameter>--mixed-context</Parameter>
-					</CEFCommandLine>
-				</Resources>
-				<Lifecycle>
-					<AutoVisible>true</AutoVisible>
-				</Lifecycle>
-				<UI>
-					<Type>Panel</Type>
-					<Menu>%UI_panelMenuName</Menu>
-					<Geometry>
-						<Size>
-							<Height>800</Height>
-							<Width>500</Width>
-						</Size>
-						<MaxSize>
-							<Height>10000</Height>
-							<Width>600</Width>
-						</MaxSize>
-						<MinSize>
-							<Height>200</Height>
-							<Width>300</Width>
-						</MinSize>
-					</Geometry>
-				</UI>
-			</DispatchInfo>
-		</Extension>
-	</DispatchInfoList>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ExtensionManifest ExtensionBundleId="com.adobe.susi-dva" ExtensionBundleName="SUSI" ExtensionBundleVersion="1.0" Version="5.0">
+  <ExtensionList>
+    <Extension Id="com.adobe.susi-dva.extension" Version="1.0"/>
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList>
+      <Host Name="PPRO" Version="[9.0,99.9]"/>
+      <Host Name="AME" Version="[9.0,99.9]"/>
+      <Host Name="AEFT" Version="[13.5,99.9]"/>
+    </HostList>
+    <LocaleList>
+      <Locale Code="All"/>
+    </LocaleList>
+    <RequiredRuntimeList>
+      <RequiredRuntime Name="CSXS" Version="6.0"/>
+    </RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.adobe.susi-dva.extension">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./index.html</MainPath>
+        </Resources>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>Adobe SUSI Login</Menu>
+          <Geometry>
+            <Size>
+              <Height>680</Height>
+              <Width>850</Width>
+            </Size>
+            <MaxSize>
+              <Height>680</Height>
+              <Width>850</Width>
+            </MaxSize>
+            <MinSize>
+              <Height>680</Height>
+              <Width>850</Width>
+            </MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
 </ExtensionManifest>
