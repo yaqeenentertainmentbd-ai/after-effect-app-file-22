@@ -1,0 +1,26 @@
+layout prepPlaybackDialog
+{
+    view dialog(name: '$$$/MediaCoreUI/PrepPlaybackDialog/kPrepPlaybackDialogTitle=Initializing GPU', identifier:'PrepPlayback', spacing: 15)
+    {
+		column(spacing: 10, child_horizontal: @align_center, child_vertical: @align_proportional)
+		{
+			row(child_horizontal: @align_fill, horizontal: @align_fill)
+			{
+				static_text(name: '$$$/MediaCoreUI/PrepPlaybackDialog/kOptimize=Please stand by for playback', identifier:'prepPlaybackDots');
+				static_text(name: '$$$/MediaCoreUI/PrepPlaybackDialog/kPrepPlaybackPercentage=@0%', identifier:'percentText', horizontal: @align_right);
+			}
+			row(child_horizontal: @align_fill, horizontal: @align_fill)
+			{
+				progress_bar(name:'$$$/private/ProgressBar=ProgressBar', identifier:'progressBar', width:350, height:15, key_start_value:0, key_total_value:100);
+			}
+			row(child_horizontal: @align_fill, horizontal: @align_fill)
+			{
+				static_text(name: '$$$/MediaCoreUI/PrepPlaybackDialog/kPrepPlaybackMsg=This process is required after new installations or driver updates.', identifier:'prepMessage');
+			}
+			row(child_horizontal: @align_right, horizontal: @align_right)
+			{
+				button(name: '$$$/MediaCoreUI/PrepPlaybackDialog/kMinimize=Minimize', commit_appearance: true, identifier:'minimize');
+			}
+		}
+    }
+}

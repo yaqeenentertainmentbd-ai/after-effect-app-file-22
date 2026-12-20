@@ -1,0 +1,41 @@
+layout PhotoshopImporterPrefsDialog
+{
+    view dialog(identifier: 'PhotoshopImporterPrefs', name: '$$$/MediaCoreUI/ImportLayeredFileDialog/kResMediaCoreUIImportLayeredFileDialogTitle=Import Layered File: ', canResize: 'true', resizeChildren: 'false')
+    {
+        row(margin: [6,5,0,0])
+        {
+            column(spacing: 9)
+            {
+                popup(identifier: 'importAs', name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/kResMediaCoreUIImportAs=Import As ', horizontal: @align_fill, guide_mask:[@guide_label])
+                {
+                    popup_item(name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/MergeAllLayers=Merge All Layers');
+                    popup_item(name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/MergedLayers=Merged Layers');
+                    popup_item(name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/Footage=Individual Layers');
+                    popup_item(name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/Sequence=Sequence');
+                }       
+                list(identifier: 'layerSelection', useCheckboxes:true, direction:'vertical', width: 240, height: 124, horizontal: @align_fill, guide_mask:[@guide_label]);        
+                popup(identifier: 'dimensions', name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/FootageDimensions=Footage Dimensions ', horizontal: @align_fill)
+                {
+                    popup_item(name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/DocumentSize=Document Size');
+                    popup_item(name: '$$$/MediaCoreUI/PhotoshopImporterPrefs/LayerSize=Layer Size');
+                }
+                   
+            }
+            column(child_horizontal: @align_fill)
+            {
+                column(child_horizontal: @align_fill, spacing: 9)
+                {
+                    button(name:'$$$/dvaeve/OkCancelRow/OKButton=OK', identifier:'okButton', default:'true', set_default_focus: true);
+                    button(name:'$$$/dvaeve/OkCancelRow/CancelButton=Cancel', identifier:'cancelButton');
+                }
+
+                column(child_horizontal: @align_fill,  margin: [4,0,0,0], spacing: 9)
+                {
+                    button(name:'$$$/MediaCoreUI/PhotoshopImporterPrefs/SelectAll=Select All', identifier:'selectAllButton');
+                    button(name:'$$$/MediaCoreUI/PhotoshopImporterPrefs/SelectNone=Select None', identifier:'selectNoneButton');
+                    button(name:'$$$/MediaCoreUI/PhotoshopImporterPrefs/ResetSelection=Reset Selection', identifier:'resetSelectionButton');
+                }
+            }                               
+        }
+    }
+}
