@@ -1,0 +1,513 @@
+{
+ "blocklist_version": 1,
+ "default_info": {
+  "OS": {
+   "info_message": "Die Version Ihres Betriebssystems ist nicht mit der Adobe-Anwendung kompatibel.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html"
+  },
+  "Video": {
+   "info_message": "Die aktuelle Softwareversion Ihres Videogeräts kann möglicherweise Probleme mit Ihrer Adobe-Anwendung verursachen.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html"
+  },
+  "Audio": {
+   "info_message": "Die aktuelle Softwareversion Ihres Audiogeräts kann möglicherweise Probleme mit Ihrer Adobe-Anwendung verursachen.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html"
+  },
+  "Network": {
+   "info_message": "Die aktuelle Softwareversion Ihres Netzwerkgeräts kann möglicherweise Probleme mit Ihrer Adobe-Anwendung verursachen.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html"
+  },
+  "File": {
+   "info_message": "Ihre Adobe-Anwendung verweist auf eine Drittanbieterkomponente, die bekanntermaßen Probleme verursacht.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html"
+  },
+  "Property": {
+   "info_message": "Ihre Adobe-Anwendung verweist auf eine Drittanbieterkomponente, die bekanntermaßen Probleme verursacht.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html"
+  }
+ },
+ "blocklist": [
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:45e483f99f0ed367d481cefa1386b88f2daa8bf8",
+   "versions": [
+    "0.0.0.0 - 0.0.4.2530",
+    "0.0.4.2532 - 0.0.4.2603",
+    "0.0.4.2605 - 0.0.4.2625",
+    "0.0.4.2627 - 0.0.4.2651",
+    "0.0.4.2653 - 0.0.4.2671",
+    "0.0.4.2673 - 0.0.4.2693",
+    "0.0.4.2695 - 0.0.4.2710"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:21db20abdfd69ae9f3a836fc21e21a059af7302c",
+   "versions": [
+    "0.0.4.2712 - 0.0.4.2732"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:7156fc102077d9459d1e95ca907bbb255f1e878c",
+   "versions": [
+    "0.0.4.2734 - 0.0.4.2747"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:21f0aa6c5366067d3cc91980810af64a67a292f1",
+   "versions": [
+    "0.0.4.2749 - 0.0.4.2759"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:00471fcaacdcdc91d22cdf9074b7d25d864aedca",
+   "versions": [
+    "0.0.4.2761 - 0.0.4.2770"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:573fe51fd619e6e39e120fa47938fce3809807b1",
+   "versions": [
+    "0.0.4.2772 - 0.0.4.3085"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAAP-1357",
+   "versions": [
+    "0.0.4.4097 - 0.0.4.5176"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:62eaffcbd774662fc4555ad48e0af31d29aab217",
+   "versions": [
+    "0.0.4.6109 - 0.0.4.6132"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAAP-1394",
+   "versions": [
+    "0.0.4.9613 - 0.0.5.1276"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit dem genutzten Treiber festgestellt, das zu Decodierungsfehlern im verwendeten Adobe-Programm führen kann. Hilfe bieten die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAFM-7126",
+   "versions": [
+    "0.0.5.2687 - 0.0.5.2726"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "INFO",
+   "info_message": "Der vorhandene Videotreiber entspricht nicht den Systemanforderungen für dieses Adobe-Programm unter Windows 11. Bitte den Anweisungen unter dem unten angegebenen Link folgen, um den Treiber zu aktualisieren.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "dependencies": [
+    {
+     "type": "OS",
+     "name": "^.*\\bWindows\\b.*$",
+     "versions": [
+      "10.0.22000 - 10.0.+.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1252",
+   "versions": [
+    "0.0.0.0 - 0.0.4.7211"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "INFO",
+   "info_message": "Der vorhandene Grafiktreiber wird in einer kommenden Version nicht mehr unterstützt. Bitte auf einen neueren Grafiktreiber aktualisieren.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "issue_identifier": "jira:DVAAP-1538-driver",
+   "versions": [
+    "0.0.0.0 - 0.0.4.5238"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA Quadro ((K(?!(2200M?|620M|620|1200)\\b))|((410|Plex)\\b)).*$",
+   "error_level": "INFO",
+   "info_message": "Der vorhandene Grafikkarte wird in einer kommenden Version nicht mehr unterstützt. Bitte auf eine neuere Grafikkarte aktualisieren.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-Quadro"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA GeForce (GTX? )?(?!(750|745|830M|950M|945M|850M|860M|950A|960A|930M|960M|840M|830A|845M|850A|840A|TITAN)\\b)((4\\d\\dM?)|(5\\d\\dM?X?)|920M|920A|([6-8]\\d\\d[AM]?X?))\\b.*$",
+   "error_level": "INFO",
+   "info_message": "Der vorhandene Grafikkarte wird in einer kommenden Version nicht mehr unterstützt. Bitte auf eine neuere Grafikkarte aktualisieren.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-GeForce"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA.*\\b((GTX TITAN(?! X)\\b)|(Tesla (C|K))|(GTS)|(NVS (310|315|510|4200M|5200M|5400M)\\b)).*$",
+   "error_level": "INFO",
+   "info_message": "Der vorhandene Grafikkarte wird in einer kommenden Version nicht mehr unterstützt. Bitte auf eine neuere Grafikkarte aktualisieren.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-other"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version des Intel-Grafiktreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen die Aktualisierung auf Treiberversion 15.33.53.5161 oder höher. Treiber werden von Intel oder dem Hersteller des Computers bereitgestellt.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.0.0 - 0.0.10.5160"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version des Intel-Grafiktreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen die Aktualisierung auf Treiberversion 15.36.41.5180 oder höher. Treiber werden von Intel oder dem Hersteller des Computers bereitgestellt.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.11.0000 - 0.0.14.5179"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version des Intel-Grafiktreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen die Aktualisierung auf Treiberversion 15.40.47.5166 oder höher. Treiber werden von Intel oder dem Hersteller des Computers bereitgestellt.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.15.0000 - 0.0.15.5165"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version des Intel-Grafiktreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen die Aktualisierung auf Treiberversion 15.45.33.5164 oder höher. Treiber werden von Intel oder dem Hersteller des Computers bereitgestellt.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.16.0000 - 0.0.16.5163"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version Ihres Intel-Anzeigentreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen die Aktualisierung auf Treiberversion 100.8476 oder höher. Treiber werden von Intel oder dem Hersteller Ihres Computers bereitgestellt.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-intel.html",
+   "issue_identifier": "sha:bd980ce6a5d3d8f2f47a9af1a64d3ebd38018dd9",
+   "versions": [
+    "0.0.17.0000 - 0.0.100.6285"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version Ihres Intel-Anzeigentreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen die Aktualisierung auf Treiberversion 100.8476 oder höher. Treiber werden von Intel oder dem Hersteller Ihres Computers bereitgestellt.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-intel.html",
+   "issue_identifier": "sha:61b01daf2b496dcb57775bea3e68d80472acfe09",
+   "versions": [
+    "0.0.100.8191 - 0.0.100.8475"
+   ]
+  },
+  {
+   "type": "File",
+   "name": "<DroverAllUserPluginsDir>\\7.0\\MediaCore\\Red Giant VFX\\Supercomp.aex",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAE-4224481",
+   "info_message": "Die derzeit installierte Version von Red Giant Supercomp kann dazu führen, dass After Effects beim Beenden der Anwendung abstürzt. Bitte führen Sie über die Maxon-App ein Upgrade auf 2023.0.1 oder höher durch.",
+   "info_url": "https://support.maxon.net/hc/articles/6287296688028-VFX-2023-0-1-October-17-2022",
+   "versions": [
+    "2023.0.0.0 - 2023.0.0.+"
+   ]
+  },
+  {
+   "type": "File",
+   "name": "<ProgramFiles>\\NVIDIA Corporation\\NVIDIA GeForce Experience",
+   "error_level": "INFO",
+   "info_message": "Beim Ausführen eines Adobe-Programms auf Computern mit NVIDIA-Karten tritt bei den neuesten NVIDIA-Treibern ein Fehler auf, der zum Absturz des Programms führen kann. Aktuelle Informationen, einschließlich möglicher Problemumgehungen oder Lösungen, finden Sie im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/crashes-after-updating-nvidia-latest-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bNVIDIA\\b.*$",
+     "version_mask": "0.0.+",
+     "version_mod": "0.0.10.+",
+     "versions": [
+      "0.0.5.2743 - 0.0.5.2848"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1732-GeForce"
+  },
+  {
+   "type": "File",
+   "name": "<ProgramFiles>\\NVIDIA Corporation\\NVIDIA RTX Experience",
+   "error_level": "INFO",
+   "info_message": "Beim Ausführen eines Adobe-Programms auf Computern mit NVIDIA-Karten tritt bei den neuesten NVIDIA-Treibern ein Fehler auf, der zum Absturz des Programms führen kann. Aktuelle Informationen, einschließlich möglicher Problemumgehungen oder Lösungen, finden Sie im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/crashes-after-updating-nvidia-latest-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bNVIDIA\\b.*$",
+     "version_mask": "0.0.+",
+     "version_mod": "0.0.10.+",
+     "versions": [
+      "0.0.5.2743 - 0.0.5.2848"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1732-RTX"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA hat ein Problem mit Ihrem Treiber festgestellt, das zu zufälligen Abstürzen Ihres Adobe-Programms führen kann. Befolgen Sie bitte die Anweisungen im verlinkten Artikel.",
+   "info_url": "https://helpx.adobe.com/x-productkb/multi/premiere-pro-and-after-effects-crash-with-recent-nvidia-drivers.html?trackingid=YP7XG568&mv=in-product&mv2=ae",
+   "issue_identifier": "jira:DVAAP-1814",
+   "versions": [
+    "0.0.5.2850 - 0.0.5.2888",
+    "0.0.5.2896 - 0.0.5.2910",
+    "0.0.5.2912 - 0.0.5.2918",
+    "0.0.5.2920 - 0.0.5.3126"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(Arc).*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version des Intel-Anzeigentreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen nachdrücklich, die Treiberversion für Ihre separaten Intel-Grafikkarten zu aktualisieren. Treiber sind von Intel oder dem Hersteller des Computers erhältlich.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/update-intel-graphics-drivers.html",
+   "issue_identifier": "jira:DVAFM-7777-Arc-Only",
+   "versions": [
+    "0.0.0.0 - 0.0.101.4254"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(Iris|UHD)\\b.*\\D([7-9]\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Die aktuelle Version des Intel-Anzeigentreibers kann zu Problemen bei Leistung und Stabilität führen. Wir empfehlen nachdrücklich, die Treiberversion für Ihre integrierten Intel-Karten zu aktualisieren. Treiber sind von Intel oder dem Hersteller des Computers erhältlich.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/update-intel-graphics-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bIntel\\b.*\\b(Arc).*$"
+    }
+   ],
+   "issue_identifier": "jira:DVAFM-7777",
+   "versions": [
+    "0.0.100.9316 - 0.0.101.4254"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA Quadro ((K(?!(2200M?|620M|620|1200)\\b))|((410|Plex)\\b)).*$",
+   "error_level": "WARN",
+   "info_message": "Ihre Grafikkarte wird nicht mehr unterstützt. Bitte aktualisieren Sie auf eine neuere Grafikkarte.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-Quadro"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA GeForce (GTX? )?(?!(750|745|830M|950M|945M|850M|860M|950A|960A|930M|960M|840M|830A|845M|850A|840A|TITAN)\\b)((4\\d\\dM?)|(5\\d\\dM?X?)|920M|920A|([6-8]\\d\\d[AM]?X?))\\b.*$",
+   "error_level": "WARN",
+   "info_message": "Ihre Grafikkarte wird nicht mehr unterstützt. Bitte aktualisieren Sie auf eine neuere Grafikkarte.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-GeForce"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA.*\\b((GTX TITAN(?! X)\\b)|(Tesla (C|K))|(GTS)|(NVS (310|315|510|4200M|5200M|5400M)\\b)).*$",
+   "error_level": "WARN",
+   "info_message": "Ihre Grafikkarte wird nicht mehr unterstützt. Bitte aktualisieren Sie auf eine neuere Grafikkarte.",
+   "info_url": "https://helpx.adobe.com/de/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-other"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "versions": [
+    "0.0.0.0 - 0.0.5.2224"
+   ],
+   "error_level": "WARN",
+   "info_message": "Ihr Videotreiber entspricht nicht den Systemanforderungen für diese Adobe-Anwendung. Folgen Sie den Anweisungen unter dem unten angegebenen Link, um Ihren Treiber zu aktualisieren.",
+   "info_url": "https://helpx.adobe.com/de/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8"
+  },
+  {
+   "type": "File",
+   "name": "<DroverAllUserPluginsDir>\\7.0\\MediaCore\\MisterHorse\\AnimationComposer\\AnimationComposer.aex",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAE-4227101",
+   "info_message": "Die derzeit installierte Version von Mister Horse Animation Composer kann zum Absturz von After Effects führen. Bitte aktualisieren Sie mit dem Mister Horse Product Manager auf Animation Composer 3 oder höher.",
+   "info_url": "https://help.misterhorse.com/hc/en-us/articles/360015718257-Upgrading-from-Animation-Composer-2-to-Animation-Composer-3",
+   "versions": [
+    "1.0.10.1 - +"
+   ]
+  },
+  {
+   "type": "Property",
+   "name": "system.memory.installed_physical_mb",
+   "ilt": "16128",
+   "info_message": "Ihr System ist mit weniger als 16 GB RAM ausgestattet. Um ein reibungsloses Arbeiten mit Ihrer Adobe-Anwendung zu gewährleisten, sollten Sie sicherstellen, dass Ihr Computer die minimalen Systemanforderungen erfüllt. Eine Unterschreitung dieser Spezifikationen kann zu einer suboptimalen Leistung führen. Für eine optimale Leistung, insbesondere für 4K-Medien, beachten Sie die empfohlenen Systemanforderungen.",
+   "info_url": "https://helpx.adobe.com/de/after-effects/system-requirements.html",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAP-2145"
+  }
+ ]
+}

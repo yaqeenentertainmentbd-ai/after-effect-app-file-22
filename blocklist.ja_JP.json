@@ -1,0 +1,513 @@
+{
+ "blocklist_version": 1,
+ "default_info": {
+  "OS": {
+   "info_message": "ご使用のバージョンのオペレーティングシステムは、アドビのアプリケーションと互換性がありません。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html"
+  },
+  "Video": {
+   "info_message": "ご使用のビデオデバイスソフトウェアの現在のバージョンは、アドビのアプリケーションに問題を引き起こす可能性があります。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html"
+  },
+  "Audio": {
+   "info_message": "ご使用のオーディオデバイスソフトウェアの現在のバージョンは、アドビのアプリケーションで問題を引き起こす可能性があります。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html"
+  },
+  "Network": {
+   "info_message": "ご使用のネットワークデバイスソフトウェアの現在のバージョンは、アドビのアプリケーションに問題を引き起こす可能性があります。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html"
+  },
+  "File": {
+   "info_message": "アドビのアプリケーションは、問題を引き起こすことが知られているサードパーティコンポーネントを参照しています。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html"
+  },
+  "Property": {
+   "info_message": "アドビのアプリケーションは、問題を引き起こすことが知られているサードパーティコンポーネントを参照しています。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html"
+  }
+ },
+ "blocklist": [
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:45e483f99f0ed367d481cefa1386b88f2daa8bf8",
+   "versions": [
+    "0.0.0.0 - 0.0.4.2530",
+    "0.0.4.2532 - 0.0.4.2603",
+    "0.0.4.2605 - 0.0.4.2625",
+    "0.0.4.2627 - 0.0.4.2651",
+    "0.0.4.2653 - 0.0.4.2671",
+    "0.0.4.2673 - 0.0.4.2693",
+    "0.0.4.2695 - 0.0.4.2710"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:21db20abdfd69ae9f3a836fc21e21a059af7302c",
+   "versions": [
+    "0.0.4.2712 - 0.0.4.2732"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:7156fc102077d9459d1e95ca907bbb255f1e878c",
+   "versions": [
+    "0.0.4.2734 - 0.0.4.2747"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:21f0aa6c5366067d3cc91980810af64a67a292f1",
+   "versions": [
+    "0.0.4.2749 - 0.0.4.2759"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:00471fcaacdcdc91d22cdf9074b7d25d864aedca",
+   "versions": [
+    "0.0.4.2761 - 0.0.4.2770"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:573fe51fd619e6e39e120fa47938fce3809807b1",
+   "versions": [
+    "0.0.4.2772 - 0.0.4.3085"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAAP-1357",
+   "versions": [
+    "0.0.4.4097 - 0.0.4.5176"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:62eaffcbd774662fc4555ad48e0af31d29aab217",
+   "versions": [
+    "0.0.4.6109 - 0.0.4.6132"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAAP-1394",
+   "versions": [
+    "0.0.4.9613 - 0.0.5.1276"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでデコードエラーを引き起こす可能性があるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAFM-7126",
+   "versions": [
+    "0.0.5.2687 - 0.0.5.2726"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "INFO",
+   "info_message": "お使いのビデオドライバーは、Windows 11 でのこのアドビアプリケーションのシステム要件を満たしていません。以下のリンクの指示に従って、ドライバーをアップデートしてください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "dependencies": [
+    {
+     "type": "OS",
+     "name": "^.*\\bWindows\\b.*$",
+     "versions": [
+      "10.0.22000 - 10.0.+.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1252",
+   "versions": [
+    "0.0.0.0 - 0.0.4.7211"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "INFO",
+   "info_message": "お使いのグラフィックドライバーは、今後のリリースでサポートされなくなります。新しいグラフィックドライバーに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "issue_identifier": "jira:DVAAP-1538-driver",
+   "versions": [
+    "0.0.0.0 - 0.0.4.5238"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA Quadro ((K(?!(2200M?|620M|620|1200)\\b))|((410|Plex)\\b)).*$",
+   "error_level": "INFO",
+   "info_message": "お使いのグラフィックカードは、今後のリリースでサポートされなくなります。新しいグラフィックカードに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-Quadro"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA GeForce (GTX? )?(?!(750|745|830M|950M|945M|850M|860M|950A|960A|930M|960M|840M|830A|845M|850A|840A|TITAN)\\b)((4\\d\\dM?)|(5\\d\\dM?X?)|920M|920A|([6-8]\\d\\d[AM]?X?))\\b.*$",
+   "error_level": "INFO",
+   "info_message": "お使いのグラフィックカードは、今後のリリースでサポートされなくなります。新しいグラフィックカードに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-GeForce"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA.*\\b((GTX TITAN(?! X)\\b)|(Tesla (C|K))|(GTS)|(NVS (310|315|510|4200M|5200M|5400M)\\b)).*$",
+   "error_level": "INFO",
+   "info_message": "お使いのグラフィックカードは、今後のリリースでサポートされなくなります。新しいグラフィックカードに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-other"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。ドライバーバージョン 15.33.53.5161 以降に更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元から提供されています。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.0.0 - 0.0.10.5160"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。ドライバーバージョン 15.36.41.5180 以降に更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元から提供されています。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.11.0000 - 0.0.14.5179"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "お使いの Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。ドライバーバージョン 15.40.47.5166 以降に更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元から提供されています。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.15.0000 - 0.0.15.5165"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "お使いの Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。ドライバーバージョン 15.45.33.5164 以降に更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元から提供されています。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.16.0000 - 0.0.16.5163"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。ドライバーバージョン 100.8476 以降に更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元によって提供されます。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-intel.html",
+   "issue_identifier": "sha:bd980ce6a5d3d8f2f47a9af1a64d3ebd38018dd9",
+   "versions": [
+    "0.0.17.0000 - 0.0.100.6285"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。ドライバーバージョン 100.8476 以降に更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元によって提供されます。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-intel.html",
+   "issue_identifier": "sha:61b01daf2b496dcb57775bea3e68d80472acfe09",
+   "versions": [
+    "0.0.100.8191 - 0.0.100.8475"
+   ]
+  },
+  {
+   "type": "File",
+   "name": "<DroverAllUserPluginsDir>\\7.0\\MediaCore\\Red Giant VFX\\Supercomp.aex",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAE-4224481",
+   "info_message": "Red Giant Supercomp の現在インストールされているバージョンでは、アプリケーションの終了時に After Effects がクラッシュする可能性があります。Maxon アプリから、2023.0.1 以降にアップグレードしてください。",
+   "info_url": "https://support.maxon.net/hc/articles/6287296688028-VFX-2023-0-1-October-17-2022",
+   "versions": [
+    "2023.0.0.0 - 2023.0.0.+"
+   ]
+  },
+  {
+   "type": "File",
+   "name": "<ProgramFiles>\\NVIDIA Corporation\\NVIDIA GeForce Experience",
+   "error_level": "INFO",
+   "info_message": "NVIDIA カードを搭載したマシンでアドビアプリケーションを実行すると、最新の NVIDIA ドライバーに既知のバグがあり、アプリケーションがクラッシュする可能性があります。考えられる回避策や解決策を含む最新情報については、リンク先の記事を参照してください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/crashes-after-updating-nvidia-latest-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bNVIDIA\\b.*$",
+     "version_mask": "0.0.+",
+     "version_mod": "0.0.10.+",
+     "versions": [
+      "0.0.5.2743 - 0.0.5.2848"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1732-GeForce"
+  },
+  {
+   "type": "File",
+   "name": "<ProgramFiles>\\NVIDIA Corporation\\NVIDIA RTX Experience",
+   "error_level": "INFO",
+   "info_message": "NVIDIA カードを搭載したマシンでアドビアプリケーションを実行すると、最新の NVIDIA ドライバーに既知のバグがあり、アプリケーションがクラッシュする可能性があります。考えられる回避策や解決策を含む最新情報については、リンク先の記事を参照してください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/crashes-after-updating-nvidia-latest-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bNVIDIA\\b.*$",
+     "version_mask": "0.0.+",
+     "version_mod": "0.0.10.+",
+     "versions": [
+      "0.0.5.2743 - 0.0.5.2848"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1732-RTX"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA は、アドビアプリケーションでランダムなクラッシュを引き起こす可能性のあるドライバーのバグを特定しました。リンク先の記事に記載されている手順に従ってください。",
+   "info_url": "https://helpx.adobe.com/x-productkb/multi/premiere-pro-and-after-effects-crash-with-recent-nvidia-drivers.html?trackingid=YP7XG568&mv=in-product&mv2=ae",
+   "issue_identifier": "jira:DVAAP-1814",
+   "versions": [
+    "0.0.5.2850 - 0.0.5.2888",
+    "0.0.5.2896 - 0.0.5.2910",
+    "0.0.5.2912 - 0.0.5.2918",
+    "0.0.5.2920 - 0.0.5.3126"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(Arc).*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "お使いの Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。Intel ディスクリートグラフィックスカードのドライバーバージョンを更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元から提供されています。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/update-intel-graphics-drivers.html",
+   "issue_identifier": "jira:DVAFM-7777-Arc-Only",
+   "versions": [
+    "0.0.0.0 - 0.0.101.4254"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(Iris|UHD)\\b.*\\D([7-9]\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "お使いの Intel ディスプレイドライバーの現在のバージョンは、パフォーマンスや安定性上の問題を引き起こす可能性があります。Intel 統合カードのドライバーバージョンを更新することを強くお勧めします。ドライバーは、Intel またはお使いのコンピューターの製造元から提供されています。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/update-intel-graphics-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bIntel\\b.*\\b(Arc).*$"
+    }
+   ],
+   "issue_identifier": "jira:DVAFM-7777",
+   "versions": [
+    "0.0.100.9316 - 0.0.101.4254"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA Quadro ((K(?!(2200M?|620M|620|1200)\\b))|((410|Plex)\\b)).*$",
+   "error_level": "WARN",
+   "info_message": "お使いのグラフィックカードはサポートされなくなりました。新しいグラフィックカードに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-Quadro"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA GeForce (GTX? )?(?!(750|745|830M|950M|945M|850M|860M|950A|960A|930M|960M|840M|830A|845M|850A|840A|TITAN)\\b)((4\\d\\dM?)|(5\\d\\dM?X?)|920M|920A|([6-8]\\d\\d[AM]?X?))\\b.*$",
+   "error_level": "WARN",
+   "info_message": "お使いのグラフィックカードはサポートされなくなりました。新しいグラフィックカードに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-GeForce"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA.*\\b((GTX TITAN(?! X)\\b)|(Tesla (C|K))|(GTS)|(NVS (310|315|510|4200M|5200M|5400M)\\b)).*$",
+   "error_level": "WARN",
+   "info_message": "お使いのグラフィックカードはサポートされなくなりました。新しいグラフィックカードに更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-other"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "versions": [
+    "0.0.0.0 - 0.0.5.2224"
+   ],
+   "error_level": "WARN",
+   "info_message": "お使いのビデオドライバーは、このアドビアプリケーションの必要システム構成を満たしていません。以下のリンクの指示に従って、ドライバーを更新してください。",
+   "info_url": "https://helpx.adobe.com/jp/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8"
+  },
+  {
+   "type": "File",
+   "name": "<DroverAllUserPluginsDir>\\7.0\\MediaCore\\MisterHorse\\AnimationComposer\\AnimationComposer.aex",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAE-4227101",
+   "info_message": "現在インストールされている Mister Horse Animation Composer のバージョンにより、After Effects がクラッシュする場合があります。Mister Horse Product Manager を使用して、Animation Composer 3 以降にアップグレードしてください。",
+   "info_url": "https://help.misterhorse.com/hc/en-us/articles/360015718257-Upgrading-from-Animation-Composer-2-to-Animation-Composer-3",
+   "versions": [
+    "1.0.10.1 - +"
+   ]
+  },
+  {
+   "type": "Property",
+   "name": "system.memory.installed_physical_mb",
+   "ilt": "16128",
+   "info_message": "お使いのシステムに搭載されている RAM は 16 GB 未満です。アドビのアプリケーションをシームレスに操作できるようにするには、コンピューターが最小必要システム構成を満たしていることを確認してください。これらの仕様を満たさないと、最適なパフォーマンスが得られない可能性があります。特に 4K メディアで最適なパフォーマンスを得るには、推奨される必要システム構成に従ってください。",
+   "info_url": "https://helpx.adobe.com/jp/after-effects/system-requirements.html",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAP-2145"
+  }
+ ]
+}

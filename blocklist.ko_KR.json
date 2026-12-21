@@ -1,0 +1,513 @@
+{
+ "blocklist_version": 1,
+ "default_info": {
+  "OS": {
+   "info_message": "이 버전의 운영 체제는 Adobe 애플리케이션과 호환되지 않습니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html"
+  },
+  "Video": {
+   "info_message": "비디오 디바이스 소프트웨어의 현재 버전이 Adobe 애플리케이션과 문제가 있을 수 있습니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html"
+  },
+  "Audio": {
+   "info_message": "오디오 디바이스 소프트웨어의 현재 버전이 Adobe 애플리케이션과 문제가 있을 수 있습니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html"
+  },
+  "Network": {
+   "info_message": "네트워크 디바이스 소프트웨어의 현재 버전이 Adobe 애플리케이션과 문제가 있을 수 있습니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html"
+  },
+  "File": {
+   "info_message": "문제를 일으키는 것으로 알려진 타사 구성 요소를 Adobe 응용 프로그램이 참조합니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html"
+  },
+  "Property": {
+   "info_message": "문제를 일으키는 것으로 알려진 타사 구성 요소를 Adobe 응용 프로그램이 참조합니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html"
+  }
+ },
+ "blocklist": [
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:45e483f99f0ed367d481cefa1386b88f2daa8bf8",
+   "versions": [
+    "0.0.0.0 - 0.0.4.2530",
+    "0.0.4.2532 - 0.0.4.2603",
+    "0.0.4.2605 - 0.0.4.2625",
+    "0.0.4.2627 - 0.0.4.2651",
+    "0.0.4.2653 - 0.0.4.2671",
+    "0.0.4.2673 - 0.0.4.2693",
+    "0.0.4.2695 - 0.0.4.2710"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:21db20abdfd69ae9f3a836fc21e21a059af7302c",
+   "versions": [
+    "0.0.4.2712 - 0.0.4.2732"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:7156fc102077d9459d1e95ca907bbb255f1e878c",
+   "versions": [
+    "0.0.4.2734 - 0.0.4.2747"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:21f0aa6c5366067d3cc91980810af64a67a292f1",
+   "versions": [
+    "0.0.4.2749 - 0.0.4.2759"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:00471fcaacdcdc91d22cdf9074b7d25d864aedca",
+   "versions": [
+    "0.0.4.2761 - 0.0.4.2770"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:573fe51fd619e6e39e120fa47938fce3809807b1",
+   "versions": [
+    "0.0.4.2772 - 0.0.4.3085"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAAP-1357",
+   "versions": [
+    "0.0.4.4097 - 0.0.4.5176"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "sha:62eaffcbd774662fc4555ad48e0af31d29aab217",
+   "versions": [
+    "0.0.4.6109 - 0.0.4.6132"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAAP-1394",
+   "versions": [
+    "0.0.4.9613 - 0.0.5.1276"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 애플리케이션에서 디코드 에러를 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나와 있는 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "issue_identifier": "jira:DVAFM-7126",
+   "versions": [
+    "0.0.5.2687 - 0.0.5.2726"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "INFO",
+   "info_message": "비디오 드라이버가 Windows 11 환경의 이 Adobe 애플리케이션에 대한 시스템 요구 사항을 충족하지 않습니다. 아래 링크의 지침에 따라 드라이버를 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "dependencies": [
+    {
+     "type": "OS",
+     "name": "^.*\\bWindows\\b.*$",
+     "versions": [
+      "10.0.22000 - 10.0.+.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1252",
+   "versions": [
+    "0.0.0.0 - 0.0.4.7211"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "INFO",
+   "info_message": "그래픽 드라이버는 향후 릴리스에서 더 이상 지원되지 않습니다. 최신 그래픽 드라이버로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "issue_identifier": "jira:DVAAP-1538-driver",
+   "versions": [
+    "0.0.0.0 - 0.0.4.5238"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA Quadro ((K(?!(2200M?|620M|620|1200)\\b))|((410|Plex)\\b)).*$",
+   "error_level": "INFO",
+   "info_message": "향후 릴리스에서는 그래픽 카드가 더 이상 지원되지 않습니다. 최신 그래픽 카드로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-Quadro"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA GeForce (GTX? )?(?!(750|745|830M|950M|945M|850M|860M|950A|960A|930M|960M|840M|830A|845M|850A|840A|TITAN)\\b)((4\\d\\dM?)|(5\\d\\dM?X?)|920M|920A|([6-8]\\d\\d[AM]?X?))\\b.*$",
+   "error_level": "INFO",
+   "info_message": "향후 릴리스에서는 그래픽 카드가 더 이상 지원되지 않습니다. 최신 그래픽 카드로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-GeForce"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA.*\\b((GTX TITAN(?! X)\\b)|(Tesla (C|K))|(GTS)|(NVS (310|315|510|4200M|5200M|5400M)\\b)).*$",
+   "error_level": "INFO",
+   "info_message": "향후 릴리스에서는 그래픽 카드가 더 이상 지원되지 않습니다. 최신 그래픽 카드로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "0 - 23.+"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1538-Kepler-other"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. Intel은 드라이버를 버전 15.33.53.5161 이상으로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 사용하시는 컴퓨터의 제조업체에서 제공합니다. ",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.0.0 - 0.0.10.5160"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. Intel은 드라이버를 버전 15.36.41.5180 이상으로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 사용하시는 컴퓨터의 제조업체에서 제공합니다. ",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.11.0000 - 0.0.14.5179"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. Intel은 드라이버를 버전 15.40.47.5166 이상으로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 사용하시는 컴퓨터의 제조업체에서 제공합니다. ",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.15.0000 - 0.0.15.5165"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. Intel은 드라이버를 버전 15.45.33.5164 이상으로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 사용하시는 컴퓨터의 제조업체에서 제공합니다. ",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/support-older-intel-graphic-cards.html",
+   "issue_identifier": "jira:DVAAP-1576",
+   "versions": [
+    "0.0.16.0000 - 0.0.16.5163"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. Intel은 드라이버를 버전 100.8476 이상으로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 제조업체에서 제공합니다. ",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-intel.html",
+   "issue_identifier": "sha:bd980ce6a5d3d8f2f47a9af1a64d3ebd38018dd9",
+   "versions": [
+    "0.0.17.0000 - 0.0.100.6285"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(HD|Iris|UHD)\\b.*\\D([5-9]\\d\\d|[4-9]\\d\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. Intel은 드라이버를 버전 100.8476 이상으로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 제조업체에서 제공합니다. ",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-intel.html",
+   "issue_identifier": "sha:61b01daf2b496dcb57775bea3e68d80472acfe09",
+   "versions": [
+    "0.0.100.8191 - 0.0.100.8475"
+   ]
+  },
+  {
+   "type": "File",
+   "name": "<DroverAllUserPluginsDir>\\7.0\\MediaCore\\Red Giant VFX\\Supercomp.aex",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAE-4224481",
+   "info_message": "현재 설치된 Red Giant Supercomp 버전은 애플리케이션 종료 시 After Effects가 중단되도록 할 수 있습니다. Maxon 앱을 통해 2023.0.1 이상으로 업그레이드하십시오.",
+   "info_url": "https://support.maxon.net/hc/articles/6287296688028-VFX-2023-0-1-October-17-2022",
+   "versions": [
+    "2023.0.0.0 - 2023.0.0.+"
+   ]
+  },
+  {
+   "type": "File",
+   "name": "<ProgramFiles>\\NVIDIA Corporation\\NVIDIA GeForce Experience",
+   "error_level": "INFO",
+   "info_message": "NVIDIA 카드가 탑재된 컴퓨터에서 Adobe 애플리케이션을 실행할 때 최신 NVIDIA 드라이버에 알려진 버그가 발생하여 애플리케이션이 중단될 수 있습니다. 가능한 해결 방법 또는 해결책을 포함한 최신 정보는 링크된 게시글을 참조하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/crashes-after-updating-nvidia-latest-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bNVIDIA\\b.*$",
+     "version_mask": "0.0.+",
+     "version_mod": "0.0.10.+",
+     "versions": [
+      "0.0.5.2743 - 0.0.5.2848"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1732-GeForce"
+  },
+  {
+   "type": "File",
+   "name": "<ProgramFiles>\\NVIDIA Corporation\\NVIDIA RTX Experience",
+   "error_level": "INFO",
+   "info_message": "NVIDIA 카드가 탑재된 컴퓨터에서 Adobe 애플리케이션을 실행할 때 최신 NVIDIA 드라이버에 알려진 버그가 발생하여 애플리케이션이 중단될 수 있습니다. 가능한 해결 방법 또는 해결책을 포함한 최신 정보는 링크된 게시글을 참조하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/crashes-after-updating-nvidia-latest-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bNVIDIA\\b.*$",
+     "version_mask": "0.0.+",
+     "version_mod": "0.0.10.+",
+     "versions": [
+      "0.0.5.2743 - 0.0.5.2848"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1732-RTX"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "error_level": "WARN",
+   "info_message": "NVIDIA는 Adobe 응용 프로그램에서 임의의 충돌을 일으킬 수 있는 드라이버의 버그를 식별했습니다. 링크된 문서에 나열된 지침을 따르십시오.",
+   "info_url": "https://helpx.adobe.com/x-productkb/multi/premiere-pro-and-after-effects-crash-with-recent-nvidia-drivers.html?trackingid=YP7XG568&mv=in-product&mv2=ae",
+   "issue_identifier": "jira:DVAAP-1814",
+   "versions": [
+    "0.0.5.2850 - 0.0.5.2888",
+    "0.0.5.2896 - 0.0.5.2910",
+    "0.0.5.2912 - 0.0.5.2918",
+    "0.0.5.2920 - 0.0.5.3126"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(Arc).*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. 드라이버 버전을 Intel Discrete 그래픽 카드로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 사용하시는 컴퓨터의 제조업체에서 제공합니다.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/update-intel-graphics-drivers.html",
+   "issue_identifier": "jira:DVAFM-7777-Arc-Only",
+   "versions": [
+    "0.0.0.0 - 0.0.101.4254"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bIntel\\b.*\\b(Iris|UHD)\\b.*\\D([7-9]\\d\\d)\\b.*$",
+   "version_mask": "0.0.+",
+   "error_level": "WARN",
+   "info_message": "Intel 디스플레이 드라이버의 현재 버전으로 인해 성능과 안정성에 문제가 발생할 수 있습니다. 드라이버 버전을 Intel Integrated 카드로 업데이트할 것을 강력히 권장합니다. 드라이버는 Intel 또는 사용하시는 컴퓨터의 제조업체에서 제공합니다.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/update-intel-graphics-drivers.html",
+   "dependencies": [
+    {
+     "type": "Video",
+     "name": "^.*\\bIntel\\b.*\\b(Arc).*$"
+    }
+   ],
+   "issue_identifier": "jira:DVAFM-7777",
+   "versions": [
+    "0.0.100.9316 - 0.0.101.4254"
+   ]
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA Quadro ((K(?!(2200M?|620M|620|1200)\\b))|((410|Plex)\\b)).*$",
+   "error_level": "WARN",
+   "info_message": "그래픽 카드가 더 이상 지원되지 않습니다. 최신 그래픽 카드로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-Quadro"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA GeForce (GTX? )?(?!(750|745|830M|950M|945M|850M|860M|950A|960A|930M|960M|840M|830A|845M|850A|840A|TITAN)\\b)((4\\d\\dM?)|(5\\d\\dM?X?)|920M|920A|([6-8]\\d\\d[AM]?X?))\\b.*$",
+   "error_level": "WARN",
+   "info_message": "그래픽 카드가 더 이상 지원되지 않습니다. 최신 그래픽 카드로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-GeForce"
+  },
+  {
+   "type": "Video",
+   "name": "(?!.*\\bRTX\\b)^.*\\bNVIDIA.*\\b((GTX TITAN(?! X)\\b)|(Tesla (C|K))|(GTS)|(NVS (310|315|510|4200M|5200M|5400M)\\b)).*$",
+   "error_level": "WARN",
+   "info_message": "그래픽 카드가 더 이상 지원되지 않습니다. 최신 그래픽 카드로 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/x-productkb/multi/system-requirements-dva-apps.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8-Kepler-other"
+  },
+  {
+   "type": "Video",
+   "name": "^.*\\bNVIDIA\\b.*$",
+   "version_mask": "0.0.+",
+   "version_mod": "0.0.10.+",
+   "versions": [
+    "0.0.0.0 - 0.0.5.2224"
+   ],
+   "error_level": "WARN",
+   "info_message": "비디오 드라이버가 이 Adobe 애플리케이션의 시스템 요구 사항을 충족하지 않습니다. 아래 링크의 지침에 따라 드라이버를 업데이트하십시오.",
+   "info_url": "https://helpx.adobe.com/kr/premiere-pro/kb/drivers-video-win-nvidia.html",
+   "dependencies": [
+    {
+     "type": "File",
+     "name": "<DroverExecutableFile>",
+     "versions": [
+      "24.0.0.0 - +"
+     ]
+    }
+   ],
+   "issue_identifier": "jira:DVAAP-1507-CUDA11_8"
+  },
+  {
+   "type": "File",
+   "name": "<DroverAllUserPluginsDir>\\7.0\\MediaCore\\MisterHorse\\AnimationComposer\\AnimationComposer.aex",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAE-4227101",
+   "info_message": "현재 설치된 Mister Horse Animation Composer 버전으로 인해 After Effects가 충돌할 수 있습니다. Mister Horse 제품 관리자를 통해 Animation Composer 3 이상으로 업그레이드하세요.",
+   "info_url": "https://help.misterhorse.com/hc/en-us/articles/360015718257-Upgrading-from-Animation-Composer-2-to-Animation-Composer-3",
+   "versions": [
+    "1.0.10.1 - +"
+   ]
+  },
+  {
+   "type": "Property",
+   "name": "system.memory.installed_physical_mb",
+   "ilt": "16128",
+   "info_message": "시스템에 16GB 미만의 RAM이 장착되어 있습니다. Adobe 애플리케이션을 원활하게 사용하려면 컴퓨터가 최소 시스템 요구 사항을 충족하는지 확인하십시오. 이 사양에 미치지 못하면 최적의 성능을 발휘하지 못할 수 있습니다. 특히 4K 미디어의 경우 최적의 성능을 얻으려면 권장 시스템 요구 사항을 따라야 합니다.",
+   "info_url": "https://helpx.adobe.com/after-effects/system-requirements.html",
+   "error_level": "WARN",
+   "issue_identifier": "jira:DVAAP-2145"
+  }
+ ]
+}
