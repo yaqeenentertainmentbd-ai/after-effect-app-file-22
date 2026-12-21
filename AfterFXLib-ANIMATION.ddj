@@ -1,0 +1,7 @@
+{"Events": [
+{"workflow":"ANIMATION","subcategory":"Keyframing","type":"modify","subtype":"stream-keyframing","routing":"GLOBAL_APPROVED","data":["event.value","dva.item_count","dva.ui_path_to_access","dva.multiselect_used","content.status"]},
+{"workflow":"ANIMATION","subcategory":"Keyframing","type":"step","subtype":"stream-keyframing","routing":"GLOBAL_APPROVED","data":["event.value","dva.item_count","dva.ui_path_to_access","dva.multiselect_used","content.action"]},
+{"workflow":"ANIMATION","subcategory":"Keyframing","type":"set","subtype":"keyframe-color-label","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access","dva.project_id","dva.comp_id","dva.layer_id","event.value","dva.item_count"]},
+{"workflow":"ANIMATION","subcategory":"Keyframing","type":"select","subtype":"keyframe-label-group","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access","dva.project_id","dva.comp_id","dva.layer_id","event.value","dva.item_count"]},
+{"workflow":"ANIMATION","subcategory":"Operators","type":"apply","subtype":"text-operator","routing":"LOCAL","data":["event.value","dva.ui_path_to_access"]}
+]}

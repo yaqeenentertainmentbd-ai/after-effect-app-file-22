@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"PREVIEW","subcategory":"Settings","type":"set","subtype":"fast-preview-mode","routing":"GLOBAL_APPROVED","data":["event.value","dva.ui_path_to_access","dva.project_id","dva.composition_id"]}
+]}

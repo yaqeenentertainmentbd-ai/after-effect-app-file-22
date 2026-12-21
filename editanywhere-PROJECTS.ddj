@@ -1,0 +1,22 @@
+{"Events": [
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"convert-project","routing":"GLOBAL_APPROVED","data":["event.value","content.status","content.mimetype","dva.ui_path_to_access"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"convert-project","routing":"GLOBAL_APPROVED","data":["event.value","content.status","event.error_code","content.mimetype","dva.ui_path_to_access"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"share-team-project","routing":"GLOBAL_APPROVED","data":["dva.remote_production_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"share-team-project","routing":"GLOBAL_APPROVED","data":["event.error_desc","dva.remote_production_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"sync-team-project","routing":"GLOBAL_APPROVED","data":["dva.remote_production_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"sync-team-project","routing":"GLOBAL_APPROVED","data":["event.error_desc","dva.remote_production_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"cancel","subtype":"sync-team-project","routing":"GLOBAL_APPROVED","data":["dva.remote_production_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"disable","subtype":"team-project-sync-status","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"enable","subtype":"team-project-sync-status","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"open","subtype":"sync-media-tab","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"delete-team-project","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"info","subtype":"team-projects-reflection-restart","routing":"GLOBAL_APPROVED","data":["event.error_desc"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"reflect-team-project","routing":"GLOBAL_APPROVED","data":["event.error_desc"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"login-team-project","routing":"GLOBAL_APPROVED","data":["event.error_desc"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"continue","subtype":"invite-to-edit-button","routing":"GLOBAL_APPROVED","data":["content.type"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"continue","subtype":"project-header-menu","routing":"GLOBAL_APPROVED","data":["event.value"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"open","subtype":"project-header-menu","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"open","subtype":"team-projects-settings-dialog","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"open","subtype":"team-projects-version-history-panel","routing":"GLOBAL_APPROVED"},
+{"workflow":"PROJECTS","subcategory":"Management","type":"open","subtype":"team-projects-auto-save-history-panel","routing":"GLOBAL_APPROVED"}
+]}

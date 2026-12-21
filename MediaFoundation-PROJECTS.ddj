@@ -1,0 +1,13 @@
+{"Events": [
+{"workflow":"PROJECTS","subcategory":"Management","type":"start","subtype":"create-project","routing":"GLOBAL_APPROVED","data":["content.type","content.action","dva.ui_path_to_access","event.context_guid","pr.media_imported","pr.sequence_created","pr.proxies_created","content.extension","dva.project_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"create-project","routing":"GLOBAL_APPROVED","data":["content.type","content.action","dva.ui_path_to_access","event.context_guid","pr.media_imported","pr.sequence_created","pr.proxies_created","content.extension","dva.project_id","content.status"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"create-project","routing":"GLOBAL_APPROVED","data":["content.type","content.action","dva.ui_path_to_access","event.context_guid","pr.media_imported","pr.sequence_created","pr.proxies_created","content.extension","dva.project_id","event.error_desc"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"cancel","subtype":"create-project","routing":"GLOBAL_APPROVED","data":["content.type","content.action","dva.ui_path_to_access","event.context_guid","pr.media_imported","pr.sequence_created","pr.proxies_created","content.extension","dva.project_id"]},
+{"workflow":"PROJECTS","subcategory":"Settings","type":"set","subtype":"project-renderer","routing":"GLOBAL_APPROVED","data":["event.value","content.name","dva.ui_path_to_access"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"open-project","routing":"GLOBAL_APPROVED","data":["dva.project_id","dva.remote_production_id","dva.ui_path_to_access","content.action","content.type","content.extension","content.size"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"failure","subtype":"open-project","routing":"GLOBAL_APPROVED","data":["dva.project_id","dva.remote_production_id","dva.ui_path_to_access","content.action","content.type","content.extension","event.error_desc"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"open","subtype":"version-history-panel","routing":"GLOBAL_APPROVED","data":["dva.project_id"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"success","subtype":"add-bookmark","routing":"GLOBAL_APPROVED","data":["dva.project_id","dva.ui_path_to_access"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"aggregate","subtype":"commit-counts","routing":"GLOBAL_APPROVED","data":["dva.project_id","event.count"]},
+{"workflow":"PROJECTS","subcategory":"Management","type":"info","subtype":"version-history-count","routing":"GLOBAL_APPROVED","data":["dva.project_id","dva.bookmarked_versions_count","dva.all_versions_count"]}
+]}

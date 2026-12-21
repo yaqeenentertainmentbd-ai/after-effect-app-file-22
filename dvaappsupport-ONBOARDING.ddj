@@ -1,0 +1,8 @@
+{"Events": [
+{"workflow":"ONBOARDING","subcategory":"Tutorials","type":"start","subtype":"in-app-tutorial","routing":"GLOBAL_APPROVED","data":["content.name","event.value"]},
+{"workflow":"ONBOARDING","subcategory":"Tutorials","type":"complete","subtype":"in-app-tutorial","routing":"GLOBAL_APPROVED","data":["content.name","event.value"]},
+{"workflow":"ONBOARDING","subcategory":"Tutorials","type":"cancel","subtype":"in-app-tutorial","routing":"GLOBAL_APPROVED","data":["content.name","event.value"]},
+{"workflow":"ONBOARDING","subcategory":"Tutorials","type":"start","subtype":"in-browser-tutorial","routing":"GLOBAL_APPROVED","data":["content.name","event.value"]},
+{"workflow":"ONBOARDING","subcategory":"Tutorials","type":"open","subtype":"learn-panel","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"ONBOARDING","subcategory":"Tutorials","type":"close","subtype":"learn-panel","routing":"GLOBAL_APPROVED"}
+]}

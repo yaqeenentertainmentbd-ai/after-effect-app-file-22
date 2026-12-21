@@ -1,0 +1,12 @@
+{"Events": [
+{"workflow":"EXPORT","subcategory":"Publish","type":"open","subtype":"unified-header-share-button","routing":"GLOBAL_APPROVED"},
+{"workflow":"EXPORT","subcategory":"Publish","type":"success","subtype":"upload-media","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"failure","subtype":"upload-media","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"cancel","subtype":"upload-media","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"start","subtype":"share-first-time","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"start","subtype":"update-content","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"start","subtype":"create-new-media-link","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"apply","subtype":"copy-media-link","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"open","subtype":"frame-io-location-picker","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"set","subtype":"frame-io-location","routing":"GLOBAL_APPROVED"}
+]}

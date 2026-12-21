@@ -1,0 +1,13 @@
+{"Events": [
+{"workflow":"EFFECTS","subcategory":"Properties","type":"adjust","subtype":"transition-duration","routing":"GLOBAL_APPROVED","data":["event.value","content.category","content.name","content.type","dva.ui_path_to_access","event.context_guid"]},
+{"workflow":"EFFECTS","subcategory":"Properties","type":"adjust","subtype":"fade-shape","routing":"GLOBAL_APPROVED","data":["event.value","content.category","content.name","content.type","dva.ui_path_to_access","event.context_guid"]},
+{"workflow":"EFFECTS","subcategory":"Properties","type":"adjust","subtype":"fade-value","routing":"GLOBAL_APPROVED","data":["event.value","content.category","content.name","content.type","dva.ui_path_to_access","event.context_guid"]},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"success","subtype":"stabilizer-analysis","routing":"LOCAL","data":["dva.event_duration_ms","dva.frame_count","dva.content_width","dva.content_height","dva.pixel_aspect_ratio","dva.sequence_width","dva.sequence_height","dva.sequence_pixel_aspect_ratio"]},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"failure","subtype":"stabilizer-analysis","routing":"LOCAL","data":["dva.event_duration_ms","dva.frame_count","dva.content_width","dva.content_height","dva.pixel_aspect_ratio","dva.sequence_width","dva.sequence_height","dva.sequence_pixel_aspect_ratio","event.error_desc"]},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"apply","subtype":"auto-reframe-analyze","routing":"GLOBAL_APPROVED","data":["dva.content_duration_sec","dva.event_duration_ms","dva.content_width","dva.content_height","dva.sequence_width","dva.sequence_height","pr.reframe_direction","dva.content_scale","pr.generated_keyframes_count","pr.motion_preset","dva.sequence_id","dva.project_id"]},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"disable","subtype":"auto-reframe-overwrite-generated-path","routing":"GLOBAL_APPROVED"},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"enable","subtype":"auto-reframe-overwrite-generated-path","routing":"GLOBAL_APPROVED"},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"continue","subtype":"auto-reframe-sequence-dialog","routing":"GLOBAL_APPROVED","data":["dva.aspect_ratio","pr.motion_preset","pr.used_custom_name","pr.used_nested_sequence"]},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"open","subtype":"auto-reframe-sequence-dialog","routing":"GLOBAL_APPROVED"},
+{"workflow":"EFFECTS","subcategory":"Video Effects","type":"cancel","subtype":"auto-reframe-sequence-dialog","routing":"GLOBAL_APPROVED"}
+]}

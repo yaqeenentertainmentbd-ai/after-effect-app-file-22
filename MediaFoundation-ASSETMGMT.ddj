@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"ASSETMGMT","subcategory":"Import","type":"success","subtype":"read-mediacore-importer-media","routing":"GLOBAL_APPROVED","data":["content.status","content.author","content.category","content.extension","content.size","content.type","dva.audio_codec_family_name","dva.audio_codec_four_cc","dva.codec_container_format","dva.content_duration_sec","dva.frames_per_second","dva.content_height","dva.content_width","dva.content_resolution_type","dva.video_codec_family_name","dva.video_codec_four_cc","content.mimetype","dva.colorspace_name","dva.colorspace_type","dva.lut_name","dva.color_bit_depth","dva.chroma_subsampling","dva.audio_streams","dva.audio_stream_channels","event.context_guid"]}
+]}

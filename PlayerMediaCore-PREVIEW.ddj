@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"PREVIEW","subcategory":"Playback","type":"info","subtype":"dropped-frames-rate","routing":"GLOBAL_APPROVED","data":["event.value","event.count","dva.frame_count","dva.ram_size_mb","dva.cache_size_utilized_mb","dva.cache_size_capacity_mb"]}
+]}

@@ -1,0 +1,9 @@
+{"Events": [
+{"workflow":"INTERFACE","subcategory":"Skinning","type":"success","subtype":"get-control-skin","routing":"GLOBAL_APPROVED","data":["event.value","env.com.name","env.com.version","dva.drover_skin_version"]},
+{"workflow":"INTERFACE","subcategory":"Skinning","type":"failure","subtype":"get-control-skin","routing":"GLOBAL_APPROVED","data":["event.value","env.com.name","env.com.version","dva.drover_skin_version","event.error_type","event.error_desc"]},
+{"workflow":"INTERFACE","subcategory":"Skinning","type":"failure","subtype":"read-dna-token","routing":"GLOBAL_APPROVED","data":["event.value","env.com.name","env.com.version","dva.drover_skin_version","event.error_type","event.error_desc"]},
+{"workflow":"INTERFACE","subcategory":"Skinning","type":"log","subtype":"legacy-color-id-used","routing":"GLOBAL_APPROVED","data":["event.value","env.com.name","env.com.version","dva.drover_skin_version"]},
+{"workflow":"INTERFACE","subcategory":"Rendering","type":"success","subtype":"initialize-dialog","routing":"GLOBAL_APPROVED","data":["event.value","content.version"]},
+{"workflow":"INTERFACE","subcategory":"Rendering","type":"success","subtype":"initialize-eve-dialog","routing":"GLOBAL_APPROVED","data":["event.value","content.version","content.type"]},
+{"workflow":"INTERFACE","subcategory":"Skinning","type":"info","subtype":"app-theme-attributes","routing":"GLOBAL_APPROVED","data":["dva.theme","event.value","dva.reduce_contrast","content.action","dva.ui_path_to_access"]}
+]}

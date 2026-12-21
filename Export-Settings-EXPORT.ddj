@@ -1,0 +1,4 @@
+{"Events": [
+{"workflow":"EXPORT","subcategory":"Media","type":"add","subtype":"custom-destination","routing":"GLOBAL_APPROVED","data":["content.action"]},
+{"workflow":"EXPORT","subcategory":"Media","type":"remove","subtype":"custom-destination","routing":"GLOBAL_APPROVED"}
+]}

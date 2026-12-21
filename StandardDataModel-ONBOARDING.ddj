@@ -1,0 +1,10 @@
+{"Events": [
+{"workflow":"ONBOARDING","subcategory":"Intro Tour","type":"open","subtype":"intro-tour","routing":"GLOBAL_APPROVED"},
+{"workflow":"ONBOARDING","subcategory":"Intro Tour","type":"complete","subtype":"intro-tour","routing":"GLOBAL_APPROVED"},
+{"workflow":"ONBOARDING","subcategory":"Intro Tour","type":"close","subtype":"intro-tour","routing":"GLOBAL_APPROVED","data":["event.value"]},
+{"workflow":"ONBOARDING","subcategory":"Feature Discovery","type":"show","subtype":"auto-reframe-fyi-coachmark","routing":"GLOBAL_APPROVED"},
+{"workflow":"ONBOARDING","subcategory":"Feature Discovery","type":"show","subtype":"effects-coachmark","routing":"GLOBAL_APPROVED"},
+{"workflow":"ONBOARDING","subcategory":"Feature Discovery","type":"show","subtype":"project-setup-coachmark","routing":"GLOBAL_APPROVED"},
+{"workflow":"ONBOARDING","subcategory":"Feature Discovery","type":"show","subtype":"auto-reframe-prompt-coachmark","routing":"GLOBAL_APPROVED"},
+{"workflow":"ONBOARDING","subcategory":"Feature Discovery","type":"close","subtype":"auto-reframe-prompt-coachmark","routing":"GLOBAL_APPROVED"}
+]}

@@ -1,0 +1,6 @@
+{"Events": [
+{"workflow":"APP","subcategory":"Notification","type":"show","subtype":"update-app-toast","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Notification","type":"continue","subtype":"update-app-toast","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Notification","type":"close","subtype":"update-app-toast","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Notification","type":"hide","subtype":"update-app-toast","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]}
+]}

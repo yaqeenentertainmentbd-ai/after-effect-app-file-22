@@ -1,0 +1,7 @@
+{"Events": [
+{"workflow":"APP","subcategory":"Lifecycle","type":"complete","subtype":"init-dvaui","routing":"GLOBAL_APPROVED","data":["event.value","env.com.name","env.com.version","dva.drover_skin_version"]},
+{"workflow":"APP","subcategory":"Feedback","type":"submit","subtype":"drover-control-feedback","routing":"LOCAL","data":["content.name","dva.comment","event.value"]},
+{"workflow":"APP","subcategory":"Settings","type":"open","subtype":"app-preferences-appearance-tab","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Settings","type":"modify","subtype":"app-appearance-attributes","routing":"GLOBAL_APPROVED","data":["dva.theme","event.value","dva.reduce_contrast","content.action","dva.darkest_mode_click_count","dva.dark_mode_click_count","dva.light_mode_click_count","dva.reduce_contrast_mode_count"]},
+{"workflow":"APP","subcategory":"Settings","type":"cancel","subtype":"app-appearance-attributes","routing":"GLOBAL_APPROVED","data":["dva.theme","event.value","dva.reduce_contrast","content.action","dva.darkest_mode_click_count","dva.dark_mode_click_count","dva.light_mode_click_count","dva.reduce_contrast_mode_count"]}
+]}

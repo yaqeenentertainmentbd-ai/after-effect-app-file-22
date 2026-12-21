@@ -1,0 +1,8 @@
+{"Events": [
+{"workflow":"APP","subcategory":"Notification","type":"show","subtype":"freemium-storage-limit-banner","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Notification","type":"show","subtype":"freemium-storage-warning-banner","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Notification","type":"show","subtype":"paid-storage-limit-banner","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Notification","type":"show","subtype":"paid-storage-warning-banner","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Settings","type":"open","subtype":"app-settings-menu","routing":"GLOBAL_APPROVED"},
+{"workflow":"APP","subcategory":"Settings","type":"close","subtype":"app-settings-menu","routing":"GLOBAL_APPROVED"}
+]}

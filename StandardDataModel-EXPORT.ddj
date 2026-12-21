@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"EXPORT","subcategory":"Media","type":"start","subtype":"export-media-item","routing":"GLOBAL_APPROVED","data":["content.extension","dva.content_destination","content.type"]}
+]}

@@ -1,0 +1,6 @@
+{"Events": [
+{"workflow":"ASSETMGMT","subcategory":"Cloud","type":"set","subtype":"alternative-link","routing":"GLOBAL_APPROVED","data":["event.url","event.value"]},
+{"workflow":"ASSETMGMT","subcategory":"Cloud","type":"set","subtype":"replace-offline-media","routing":"GLOBAL_APPROVED","data":["event.url","event.value"]},
+{"workflow":"ASSETMGMT","subcategory":"Cloud","type":"apply","subtype":"share-media-mapping","routing":"GLOBAL_APPROVED","data":["event.count"]},
+{"workflow":"ASSETMGMT","subcategory":"Cloud","type":"apply","subtype":"copy-media-to-shared-storage","routing":"GLOBAL_APPROVED","data":["event.count"]}
+]}

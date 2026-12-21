@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"PROJECTS","subcategory":"Settings","type":"modify","subtype":"project-settings-color","routing":"GLOBAL_APPROVED","data":["dva.color_management_system","dva.ocio_configuration_name","dva.color_bit_depth","dva.colorspace_name","dva.colorspace_type","dva.lut_interpolation_method","ae.linearize_working_space_enabled","ae.blend_colors_enabled","ae.assume_working_gamma","ae.compensate_for_scene_referred_profiles_enabled","dva.display_colorspace_name","dva.display_colorspace_type","dva.ui_path_to_access"]}
+]}

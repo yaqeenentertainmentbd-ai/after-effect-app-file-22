@@ -1,0 +1,14 @@
+{"Events": [
+{"workflow":"PREVIEW","subcategory":"Transmit","type":"play","subtype":"transmit-playback","routing":"GLOBAL_APPROVED","data":["event.value","content.author","content.name","content.type","dva.content_width","dva.content_height","dva.content_fieldtype","dva.pixel_aspect_ratio","dva.source_color_space","dva.source_color_space_type"]},
+{"workflow":"PREVIEW","subcategory":"Transmit","type":"success","subtype":"vr-core-service-init","routing":"LOCAL"},
+{"workflow":"PREVIEW","subcategory":"Transmit","type":"failure","subtype":"vr-core-service-init","routing":"LOCAL","data":["event.error_desc"]},
+{"workflow":"PREVIEW","subcategory":"Settings","type":"modify","subtype":"playback-settings","routing":"GLOBAL_APPROVED","data":["dva.transmit_devices_json","dva.ui_path_to_access"]},
+{"workflow":"PREVIEW","subcategory":"Settings","type":"enable","subtype":"idle-time-render","routing":"GLOBAL_APPROVED","data":["content.status"]},
+{"workflow":"PREVIEW","subcategory":"Settings","type":"disable","subtype":"idle-time-render","routing":"GLOBAL_APPROVED"},
+{"workflow":"PREVIEW","subcategory":"Sequence","type":"success","subtype":"idle-time-render","routing":"GLOBAL_APPROVED","data":["dva.abort_count","dva.itr_abort_max_duration_ms","dva.itr_render_max_duration_ms","dva.item_count"]},
+{"workflow":"PREVIEW","subcategory":"Sequence","type":"cancel","subtype":"idle-time-render","routing":"GLOBAL_APPROVED","data":["dva.abort_count","dva.itr_abort_max_duration_ms","dva.itr_render_max_duration_ms"]},
+{"workflow":"PREVIEW","subcategory":"Sequence","type":"failure","subtype":"idle-time-render","routing":"GLOBAL_APPROVED","data":["dva.abort_count","dva.itr_abort_max_duration_ms","dva.itr_render_max_duration_ms","event.error_code"]},
+{"workflow":"PREVIEW","subcategory":"Transmit","type":"info","subtype":"vr-core-plugin-usage-stats","routing":"LOCAL","data":["dva.gpu_device_name","dva.head_mount_device_name","dva.display_renderer_interop_device_count","dva.display_renderer_interop_host_count","dva.content_width","dva.content_height","dva.content_max_area","dva.stereoscopic_side_by_side_frames_played_count","dva.stereoscopic_over_under_frames_played_count","dva.monoscopic_frames_played_count","dva.plugin_instances_added_count","dva.plugin_instances_removed_count"]},
+{"workflow":"PREVIEW","subcategory":"Playback","type":"aggregate","subtype":"scrub-behavior","routing":"GLOBAL_APPROVED","data":["event.context_guid","event.value","dva.distribution_sampler_quantiles_json","content.type","dva.event_version","dva.content_framerate","dva.modify_count","dva.starting_direction","dva.scrub_span"]},
+{"workflow":"PREVIEW","subcategory":"Settings","type":"open","subtype":"transmit-device-settings-dialog","routing":"GLOBAL_APPROVED","data":["content.author","dva.ui_path_to_access"]}
+]}

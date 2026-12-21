@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"ASSETMGMT","subcategory":"Properties","type":"modify","subtype":"footage-color-management","routing":"GLOBAL_APPROVED","data":["dva.media_color_space_type","dva.media_color_space","dva.overridden_color_space_type","dva.overridden_color_space","ae.preserve_rgb_enabled","ae.interpret_as_linear_light"]}
+]}

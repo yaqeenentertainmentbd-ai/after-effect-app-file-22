@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"OPERATIONAL","subcategory":"Debug","type":"failure","subtype":"modal-dialog-visibility","routing":"GLOBAL_APPROVED","data":["event.value","event.error_type"]}
+]}

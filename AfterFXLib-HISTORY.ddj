@@ -1,0 +1,6 @@
+{"Events": [
+{"workflow":"HISTORY","subcategory":"Commands","type":"apply","subtype":"bee-command","routing":"GLOBAL_APPROVED","data":["event.value"]},
+{"workflow":"HISTORY","subcategory":"Actions","type":"apply","subtype":"user-action","routing":"GLOBAL_APPROVED","data":["event.value"]},
+{"workflow":"HISTORY","subcategory":"Actions","type":"apply","subtype":"undo","routing":"REMOVED","data":["event.value"]},
+{"workflow":"HISTORY","subcategory":"Actions","type":"apply","subtype":"redo","routing":"REMOVED","data":["event.value"]}
+]}

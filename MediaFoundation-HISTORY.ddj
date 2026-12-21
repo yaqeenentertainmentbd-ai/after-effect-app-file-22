@@ -1,0 +1,3 @@
+{"Events": [
+{"workflow":"HISTORY","subcategory":"Actions","type":"apply","subtype":"execute-action","routing":"GLOBAL_APPROVED","data":["event.value","dva.project_id"]}
+]}

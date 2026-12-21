@@ -1,0 +1,4 @@
+{"Events": [
+{"workflow":"INTERFACE","subcategory":"Navigation","type":"expand","subtype":"properties-panel-section","routing":"LOCAL","data":["event.value"]},
+{"workflow":"INTERFACE","subcategory":"Navigation","type":"collapse","subtype":"properties-panel-section","routing":"LOCAL","data":["event.value"]}
+]}

@@ -1,0 +1,5 @@
+{"Events": [
+{"workflow":"INTERFACE","subcategory":"Navigation","type":"open","subtype":"cloud-menu","routing":"GLOBAL_APPROVED"},
+{"workflow":"INTERFACE","subcategory":"Navigation","type":"open","subtype":"progress-panel","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"INTERFACE","subcategory":"Navigation","type":"open","subtype":"cloud-icon","routing":"GLOBAL_APPROVED","data":["event.value","event.error_code","content.status"]}
+]}

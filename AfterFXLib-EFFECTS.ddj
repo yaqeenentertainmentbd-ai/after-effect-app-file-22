@@ -1,0 +1,12 @@
+{"Events": [
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"add","subtype":"rotobrush-foreground-stroke","routing":"GLOBAL_APPROVED","data":["event.value","event.count","ae.rotobrush_frame_type","ae.rotobrush_version","env.com.version","ae.rotobrush_overall_strokes_on_frame_count","ae.rotobrush_search_radius","ae.rotobrush_span_frame_offset"]},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"add","subtype":"rotobrush-background-stroke","routing":"GLOBAL_APPROVED","data":["event.value","event.count","ae.rotobrush_frame_type","ae.rotobrush_version","env.com.version","ae.rotobrush_overall_strokes_on_frame_count","ae.rotobrush_search_radius","ae.rotobrush_span_frame_offset"]},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"add","subtype":"refine-edge-stroke","routing":"GLOBAL_APPROVED","data":["event.value","event.count","ae.rotobrush_frame_type","ae.rotobrush_version","env.com.version","ae.rotobrush_overall_strokes_on_frame_count","ae.rotobrush_search_radius","ae.rotobrush_span_frame_offset"]},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"add","subtype":"refine-edge-eraser-stroke","routing":"GLOBAL_APPROVED","data":["event.value","event.count","ae.rotobrush_frame_type","ae.rotobrush_version","env.com.version","ae.rotobrush_overall_strokes_on_frame_count","ae.rotobrush_search_radius","ae.rotobrush_span_frame_offset"]},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"set","subtype":"rotobrush-version","routing":"GLOBAL_APPROVED","data":["event.value","ae.rotobrush_version"]},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"set","subtype":"rotobrush-quality","routing":"GLOBAL_APPROVED","data":["event.value","ae.rotobrush_version"]},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"enable","subtype":"rotobrush-classic-controls","routing":"GLOBAL_APPROVED"},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"disable","subtype":"rotobrush-classic-controls","routing":"GLOBAL_APPROVED"},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"enable","subtype":"rotobrush-search-region-view","routing":"GLOBAL_APPROVED"},
+{"workflow":"EFFECTS","subcategory":"Extraction","type":"disable","subtype":"rotobrush-search-region-view","routing":"GLOBAL_APPROVED"}
+]}

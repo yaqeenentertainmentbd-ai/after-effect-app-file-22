@@ -1,0 +1,6 @@
+{"Events": [
+{"workflow":"EXPORT","subcategory":"Publish","type":"start","subtype":"upload-sequence","routing":"GLOBAL_APPROVED","data":["event.context_guid","dva.content_destination"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"cancel","subtype":"upload-sequence","routing":"GLOBAL_APPROVED","data":["event.context_guid","dva.content_destination"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"success","subtype":"upload-sequence","routing":"GLOBAL_APPROVED","data":["event.context_guid","dva.content_destination"]},
+{"workflow":"EXPORT","subcategory":"Publish","type":"failure","subtype":"upload-sequence","routing":"GLOBAL_APPROVED","data":["event.context_guid","dva.content_destination","event.error_code","event.error_desc"]}
+]}

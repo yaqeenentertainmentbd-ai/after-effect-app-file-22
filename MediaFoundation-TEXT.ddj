@@ -1,0 +1,5 @@
+{"Events": [
+{"workflow":"TEXT","subcategory":"Graphics","type":"apply","subtype":"text-edit","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"TEXT","subcategory":"Spellcheck","type":"apply","subtype":"replace-word","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]},
+{"workflow":"TEXT","subcategory":"Spellcheck","type":"apply","subtype":"learn-word","routing":"GLOBAL_APPROVED","data":["dva.ui_path_to_access"]}
+]}
